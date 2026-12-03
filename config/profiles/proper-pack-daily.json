@@ -1,0 +1,99 @@
+{
+  "owner": "jeff",
+  "enabled": true,
+  "title": "Proper Pack Daily",
+  "tagline": "A weekday morning briefing: packaging and craft beverage, markets and business, and the world",
+  "sources": {
+    "rss": [],
+    "keywords": []
+  },
+  "segments": [
+    {
+      "title": "Packaging & Craft Beverage",
+      "focus": "News that matters to a small supplier of recyclable can carriers for craft breweries and cideries: beverage packaging, can carriers and PakTech, packaging EPR and recycling laws, aluminum and paperboard costs and tariffs, brewery and cidery openings, closures, and trends, non-alcoholic and THC beverages",
+      "stories": 5,
+      "sources": {
+        "rss": [
+          "https://www.brewbound.com/feed",
+          "https://www.packagingdive.com/feeds/news/",
+          "https://news.google.com/rss/search?q=PakTech+OR+%22can+carrier%22+OR+%22can+carriers%22+OR+%22six-pack+rings%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "https://news.google.com/rss/search?q=%22extended+producer+responsibility%22+packaging+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "https://news.google.com/rss/search?q=%22craft+beer%22+OR+%22craft+brewery%22+OR+%22craft+breweries%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "https://news.google.com/rss/search?q=cider+OR+cidery+OR+%22non-alcoholic+beer%22+OR+%22THC+beverage%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "https://news.google.com/rss/search?q=%22aluminum+can%22+OR+%22aluminum+cans%22+OR+paperboard+tariff+OR+price+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+        ],
+        "keywords": []
+      }
+    },
+    {
+      "title": "Markets & Business",
+      "focus": "Wall Street Journal-style business news: the economy, the Fed and rates, markets, major corporate moves, trade and tariffs, consumer spending, and small business conditions",
+      "stories": 5,
+      "sources": {
+        "rss": [
+          "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+          "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+          "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+        ],
+        "keywords": []
+      }
+    },
+    {
+      "title": "World",
+      "focus": "The most significant world news of the day: geopolitics, conflicts, elections, and major events an informed businessperson should know",
+      "stories": 4,
+      "sources": {
+        "rss": [
+          "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+          "https://feeds.npr.org/1004/rss.xml"
+        ],
+        "keywords": []
+      }
+    }
+  ],
+  "max_age_hours": 48,
+  "editorial_lens": "The listener is the founder of Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). Be brisk and businesslike, like a good morning business briefing. For each story give what happened and why it matters; when a story plausibly affects a small packaging supplier to craft beverage (input costs, tariffs, recycling and EPR rules, brewery health, retail sustainability demands, consumer spending), say how in one or two sentences. Never force a connection that isn't there.",
+  "scope": "global",
+  "region_hint": "",
+  "cadence": "news",
+  "depth": "titles",
+  "length_minutes": 15,
+  "schedule": "daily",
+  "schedule_day": "monday",
+  "search": {
+    "brave": false,
+    "kagi": false
+  },
+  "voices": "cariboo_signals",
+  "psa": false,
+  "base_url": "https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/shows/proper-pack-daily/",
+  "author": "Jeff Watkins",
+  "language": "en-us",
+  "categories": [
+    "Business",
+    "News"
+  ],
+  "email": "jeff@theproperpack.com",
+  "trace": {
+    "producer_url": "https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/",
+    "community": "Single listener: the founder of Proper Pack LLC",
+    "ai_generated": true,
+    "ai_role": "primary",
+    "ai_tools": [
+      "Claude",
+      "OpenAI TTS"
+    ],
+    "track": "B",
+    "disqualified": false,
+    "scores": {
+      "transparency": 4,
+      "sourceIntegrity": 2,
+      "displacement": 1,
+      "consentAttribution": 2,
+      "benefitFlow": 2,
+      "accountability": 2
+    },
+    "assessment_date": "2026-12-03",
+    "assessed_by": "self"
+  }
+}

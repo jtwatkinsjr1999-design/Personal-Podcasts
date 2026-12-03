@@ -1,0 +1,77 @@
+"""Segmented episodes: per-segment quotas, cross-segment dedup, recency, prompts."""
+
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+
+import podcast_generator as pg
+import segments
+from config_loader import load_podcast_profile
+from episode_plan import build_episode_plan
+
+
+def _art(url, title, hours_old=1, source="Feed"):
+    when = datetime.now(timezone.utc) - timedelta(hours=hours_old)
+    return {"url": url, "title": title, "summary": "", "source": source,
+            "published": format_datetime(when)}
+
+
+def test_filter_recent_drops_old_keeps_undated():
+    arts = [_art("a", "new", 2), _art("b", "old", 100),
+            {"url": "c", "title": "undated", "published": ""}]
+    kept = segments.filter_recent(arts, 48)
+    assert [a["url"] for a in kept] == ["a", "c"]
+    assert segments.filter_recent(arts, None) == arts
+
+
+def test_segments_rank_separately_with_quotas(monkeypatch, tmp_path):
+    profile = load_podcast_profile("proper-pack-daily")
+    feeds = {
+        "Packaging & Craft Beverage": [_art(f"p{i}", f"PakTech carrier story {i}") for i in range(9)]
+                                      + [_art("shared", "Tariff on aluminum cans")],
+        "Markets & Business": [_art(f"m{i}", f"Fed rates story {i}") for i in range(9)]
+                              + [_art("shared", "Tariff on aluminum cans")],
+        "World": [_art(f"w{i}", f"World story {i}") for i in range(9)]
+                 + [_art("stale", "Old world story", hours_old=200)],
+    }
+    monkeypatch.setattr(segments.sources, "gather_feed_articles",
+                        lambda sub: list(feeds[sub["title"].split(" — ", 1)[1]]))
+    monkeypatch.setattr(segments.search, "gather_keyword_articles", lambda sub: [])
+
+    plan = build_episode_plan(profile)
+    selected, _ = segments.gather_and_rank_segments(profile, plan, client=None,
+                                                    podcasts_dir=tmp_path)
+
+    by_seg = {}
+    for a in selected:
+        by_seg.setdefault(a["_segment"], []).append(a["url"])
+    assert [len(by_seg[s["title"]]) for s in profile["segments"]] == [5, 5, 4]
+    assert sum(u == "shared" for u in (a["url"] for a in selected)) <= 1
+    assert "shared" not in by_seg["Markets & Business"]
+    assert "stale" not in by_seg["World"]
+    # Output stays grouped in segment order
+    order = [a["_segment"] for a in selected]
+    assert order == sorted(order, key=[s["title"] for s in profile["segments"]].index)
+
+
+def test_prompts_group_by_segment_and_keep_trace_rules():
+    profile = load_podcast_profile("proper-pack-daily")
+    plan = build_episode_plan(profile)
+    system = pg.build_system_prompt(profile, plan)
+    assert "SEGMENTS:" in system and "1. Packaging & Craft Beverage" in system
+    assert "Proper Pack" in system                 # editorial_lens override
+    assert "SOURCE INTEGRITY" in system            # TRACE rules untouched
+    assert profile["email"] in system
+
+    block = pg._sources_block([
+        {"title": "A", "_segment": "Packaging & Craft Beverage"},
+        {"title": "B", "_segment": "Packaging & Craft Beverage"},
+        {"title": "C", "_segment": "World"},
+    ])
+    assert block.count("=== SEGMENT:") == 2
+
+
+def test_google_news_items_attributed_to_outlet():
+    import sources
+    entry = {"title": "Story - WSJ", "link": "https://x", "source": {"title": "The Wall Street Journal"}}
+    assert sources._normalize_entry(entry, "Google News")["source"] == "The Wall Street Journal"
+    assert sources._normalize_entry({"title": "t", "link": "u"}, "Brewbound")["source"] == "Brewbound"
