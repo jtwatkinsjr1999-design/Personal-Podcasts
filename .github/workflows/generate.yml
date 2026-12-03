@@ -110,10 +110,15 @@ jobs:
         run: |
           FORCE_FLAG=""
           if [ "${{ inputs.force }}" = "true" ]; then FORCE_FLAG="--force"; fi
-          python podcast_generator.py --profile "${{ matrix.profile }}" $FORCE_FLAG
+          # Keep the run log beside the episode so failures can be read from the repo.
+          mkdir -p "shows/${{ matrix.profile }}"
+          set -o pipefail
+          python podcast_generator.py --profile "${{ matrix.profile }}" $FORCE_FLAG \
+            2>&1 | tee "shows/${{ matrix.profile }}/last_run.log"
 
       - name: Commit generated artifacts
-        if: steps.schedule.outputs.due == 'true'
+        # always(): save whatever was produced (and the log) even if generation failed
+        if: always() && steps.schedule.outputs.due == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -121,7 +126,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new artifacts to commit"
           else
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+            # Commit first: git refuses to rebase with staged changes.
             git commit -m "Episode: ${{ matrix.profile }} $(date -u +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "${GITHUB_REF_NAME}"
           fi
