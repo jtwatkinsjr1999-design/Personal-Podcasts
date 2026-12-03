@@ -1,0 +1,90 @@
+🎙️ Proper Pack Daily — A weekday morning briefing: packaging and craft beverage, markets and business, and the world
+============================================================
+✅ TRACE gate passed: 13/20 (Adequate), track B
+📐 Plan: news, 14 articles, ~2250 words, fetch_bodies=False
+📥 [Packaging & Craft Beverage] 115 candidate articles
+📚 Loaded 0 articles from last 8 days
+  ℹ️ No recent citations found, no deduplication needed
+  [api] relevance scoring: 40 articles, input_tokens=6057 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6463 output_tokens=569
+  [api] relevance scoring: 35 articles, input_tokens=5762 output_tokens=499
+  [api] story clustering: 115 articles, input_tokens=20075 output_tokens=600
+  [api] story clustering: 115 articles, input_tokens=20075 output_tokens=571
+  🔗 Cluster "EU small packaging producer rules suspended": canonical="EU reaches agreement to suspend until 2032 the obligation fo", suppressed 2 duplicate(s)
+  🔗 Cluster "UK red-rated packaging producers report": canonical="More than 4,600 producers reported red-rated packaging under", suppressed 1 duplicate(s)
+  🔗 Cluster "Craft Beer Hall of Fame Doppelbock collab": canonical="American Craft Beer Hall of Fame Invites Breweries to Brew I", suppressed 1 duplicate(s)
+  🔗 Cluster "BrewDog Christmas tree London Waterloo": canonical="BrewDog Unveils Its Giant Craft Beer Christmas Tree at Londo", suppressed 1 duplicate(s)
+  🔗 Cluster "Michael Caine dies at 93": canonical="Michael Caine dies at 93: Oscar-winning star of 'Hannah and ", suppressed 3 duplicate(s)
+  🔗 Cluster "Cider Mill Christmas Village addition": canonical="Cider Mill adds Christmas Village this holiday season - WIVT", suppressed 2 duplicate(s)
+  🔗 Cluster "Pearl Street Brewery closing and founder retirement": canonical="Pearl Street Brewery to close its doors in 2027 as founder a", suppressed 1 duplicate(s)
+  🔗 Cluster "Harry Potter cider collaboration": canonical="Cider Releases New Limited-Edition Harry Potter Collaboratio", suppressed 1 duplicate(s)
+  🔗 Cluster "THC beverage federal ban": canonical="THC beverage industry races to prevent federal ban - Food Di", suppressed 2 duplicate(s)
+  🔗 Cluster "Sandford Orchards Red Zebra moderation case": canonical="U.S. Sales of Nonalcoholic Beer Rose 8.8% in the Four Weeks ", suppressed 1 duplicate(s)
+  🔗 Cluster "Sippin' Cider Festival / Athens cider event": canonical="Sip, shop and be merry: Athens’ Sippin’ Cider Festival retur", suppressed 1 duplicate(s)
+  🔗 Cluster "UK cider producers duty support calls": canonical="MP calls for more Government support for Somerset cider prod", suppressed 1 duplicate(s)
+  🔗 Cluster "Pizza cider restaurant RNLI donation": canonical="Pizza and cider restaurant to donate 50p from festive pizza ", suppressed 1 duplicate(s)
+  🔗 Cluster "Protagonist Beer closure": canonical="Protagonist Beer closes in LoSo - Axios", suppressed 1 duplicate(s)
+  🔗 Cluster "Altruist Brewing Sturbridge closing": canonical="Altruist Brewing in Sturbridge set to close at the end of th", suppressed 1 duplicate(s)
+  🔗 Cluster "Recycling EPR skin in game opinion": canonical="Amcor sees opportunities within PPWR, EPR - Plastics News", suppressed 1 duplicate(s)
+📥 [Markets & Business] 117 candidate articles
+📚 Loaded 0 articles from last 8 days
+  ℹ️ No recent citations found, no deduplication needed
+  [api] relevance scoring: 40 articles, input_tokens=3686 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=3791 output_tokens=569
+  [api] relevance scoring: 37 articles, input_tokens=3637 output_tokens=527
+  [api] story clustering: 117 articles, input_tokens=10513 output_tokens=600
+  [api] story clustering: 117 articles, input_tokens=10513 output_tokens=600
+  ⚠️  cluster_and_rescore_corpus: Claude call failed (Unterminated string starting at: line 1 column 1236 (char 1235)), skipping
+📥 [World] 37 candidate articles
+📚 Loaded 0 articles from last 8 days
+  ℹ️ No recent citations found, no deduplication needed
+  [api] relevance scoring: 37 articles, input_tokens=3582 output_tokens=527
+  [api] story clustering: 37 articles, input_tokens=3597 output_tokens=250
+  🔗 Cluster "Warren Buffett dies at 96": canonical="Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96", suppressed 2 duplicate(s)
+  🔗 Cluster "India parliament expansion and redrawn districts": canonical="Opinion | India Is About to Get a Bigger Parliament", suppressed 2 duplicate(s)
+  🔗 Cluster "Nvidia CEO Huang closed-door testimony": canonical="Jensen Huang Makes Surprise Appearance at Nvidia Conference ", suppressed 1 duplicate(s)
+  🔗 Cluster "Rubio on Russia-Ukraine war escalation": canonical="Rubio Told NATO Officials Russia Isn’t Serious About Peace i", suppressed 2 duplicate(s)
+🏆 Selected 14 stories:
+   [8] Packaging & Craft Beverage | EU reaches agreement to suspend until 2032 the obligation for small packagi
+   [8] Packaging & Craft Beverage | THC beverage industry races to prevent federal ban - Food Dive
+   [7] Packaging & Craft Beverage | Amcor pursues innovation for compostable closures
+   [7] Packaging & Craft Beverage | More than 4,600 producers reported red-rated packaging under pEPR - Circula
+   [7] Packaging & Craft Beverage | Amcor sees opportunities within PPWR, EPR - Plastics News
+   [8] Markets & Business | Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears
+   [8] Markets & Business | Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up
+   [8] Markets & Business | Customs Cracks Down at the Border, Rattling U.S. Importers
+   [7] Markets & Business | Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto
+   [7] Markets & Business | U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto
+   [7] World | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine
+   [7] World | Russian Experts Are Helping Iran With ICBM Technologies
+   [7] World | Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz
+   [6] World | Hezbollah Protests Spark Violence in Standoff With Lebanese Government
+  Generating news script (~2250 words) with claude-sonnet-5...
+  [api] 2026-12-03T18:02:23+00:00 service=claude-script input_tokens=5980
+  Polishing + fact-checking script...
+  [api] 2026-12-03T18:03:13+00:00 service=claude-polish input_tokens=7570
+💾 Saved script: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_script_2026-12-03.txt
+📋 Saved citations: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/citations_2026-12-03.json
+📊 Generating audio with music interludes...
+🎭 Parsed script into segments: welcome=6, news=51, spotlight=0, deep_dive=0
+  🎤 Generating welcome section...
+    riley: 24 chars
+  ⚠️  Retrying in 1s (attempt 1/2): Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+  ⚠️  Retrying in 2s (attempt 2/2): Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+❌ Error generating audio with music: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+⚠️  Falling back to TTS-only mode
+📊 Generating TTS-only audio...
+🎭 Parsed script into segments: welcome=6, news=51, spotlight=0, deep_dive=0
+  ⚠️  Retrying in 1s (attempt 1/2): Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+  ⚠️  Retrying in 2s (attempt 2/2): Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+❌ TTS-only generation failed: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+📊 Audio generation failed — script and citations are saved; a re-run will pick up from the feed refresh
+📄 Saved HTML transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-03.html
+📄 Saved VTT transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-03.vtt
+📡 Generating RSS feed for 'proper-pack-daily'...
+   ⚠️ No audio found for podcast_audio_2026-12-03.mp3 — skipping
+✅ Generated RSS feed with 0 episodes: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/feed.xml
+✅ Generated site index: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/index.html
+  [api totals]
+    claude-polish calls=1 input_tokens=7570
+    claude-script calls=1 input_tokens=5980

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:trace="https://tracestandard.org/ns/trace/1.0">
+<channel>
+<title>Proper Pack Daily</title>
+<link>https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/shows/proper-pack-daily/index.html</link>
+<language>en-us</language>
+<itunes:subtitle>A weekday morning briefing: packaging and craft beverage, markets and business, and the world</itunes:subtitle>
+<itunes:author>Jeff Watkins</itunes:author>
+<itunes:summary>A weekday morning briefing: packaging and craft beverage, markets and business, and the world</itunes:summary>
+<description>A weekday morning briefing: packaging and craft beverage, markets and business, and the world Corrections: jeff@theproperpack.com</description>
+<itunes:owner>
+<itunes:name>Jeff Watkins</itunes:name>
+<itunes:email>jeff@theproperpack.com</itunes:email>
+</itunes:owner>
+<itunes:category text="Business"/>
+<itunes:category text="News"/>
+<itunes:type>episodic</itunes:type>
+<itunes:explicit>false</itunes:explicit>
+<lastBuildDate>Thu, 03 Dec 2026 18:03:35 GMT</lastBuildDate>
+<trace:assessment version="1.0">
+<trace:producer url="https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/">Jeff Watkins</trace:producer>
+<trace:community>Single listener: the founder of Proper Pack LLC</trace:community>
+<trace:ai generated="true" role="primary">
+<trace:tool>Claude</trace:tool>
+<trace:tool>OpenAI TTS</trace:tool>
+</trace:ai>
+<trace:track>B</trace:track>
+<trace:disqualified>false</trace:disqualified>
+<trace:scores>
+<trace:score category="transparency" value="4" max="4"/>
+<trace:score category="sourceIntegrity" value="2" max="3"/>
+<trace:score category="displacement" value="1" max="2"/>
+<trace:score category="consentAttribution" value="2" max="4"/>
+<trace:score category="benefitFlow" value="2" max="5"/>
+<trace:score category="accountability" value="2" max="2"/>
+</trace:scores>
+<trace:total score="13" max="20" pct="65"/>
+<trace:verdict>Adequate</trace:verdict>
+<trace:assessmentDate>2026-12-03</trace:assessmentDate>
+<trace:assessedBy>self</trace:assessedBy>
+</trace:assessment>
+</channel>
+</rss>
