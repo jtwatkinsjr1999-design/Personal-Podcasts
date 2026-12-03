@@ -1,5 +1,21 @@
 # Proper Pack Daily — setup
 
+## Resume here (current state)
+
+- **Live:** runs every weekday at 10:30 UTC (4:30 a.m. Central winter). Feed: https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/shows/proper-pack-daily/feed.xml
+- **Everything is in this repo.** To change the show, edit `config/profiles/proper-pack-daily.json` (sources, stories per segment, length, the `editorial_lens` paragraph that tells the hosts who the listener is) and push.
+- **Debugging a bad episode:** read `shows/proper-pack-daily/last_run.log` (written every run) and that day's `podcasts/podcast_script_<date>.txt`.
+- **Re-running a day:** Actions → Generate Podcasts → Run workflow → profile `proper-pack-daily`. If that day already has an episode, either tick "Force" or delete that day's files in `shows/proper-pack-daily/podcasts/` first (deleting is cleaner: the dedup step otherwise treats that day's stories as already covered).
+- **Secrets** (repo Settings → Secrets → Actions): `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`. OpenAI is prepaid; keep auto-recharge on or audio stops.
+- **Cover art:** `shows/proper-pack-daily/cover.jpg`, rebuilt with `tools/make_cover.py` from the official logo in OneDrive Marketing/Branding/Logo.
+
+### Decisions so far
+- One show, four segments with their own quotas: Packaging & Craft Beverage 6, Markets & Business 5, World 3, Milwaukee & Wisconsin 3. ~14–17 min.
+- Hosts are outside journalists briefing the founder. They never say "we/our" about Proper Pack or state facts about its sales or customers.
+- Politics reported neutrally.
+- EU packaging regulation left out (covered by the separate reg-monitor digest).
+- Fixes to the upstream repo: artifact commit step (commit before rebase), same-story clustering on a top-candidate shortlist (the full batch overflowed), Google News items credited to the real outlet.
+
 A ~17-minute, two-host news briefing generated every weekday morning, in four segments:
 
 | Segment | Stories | Sources |
