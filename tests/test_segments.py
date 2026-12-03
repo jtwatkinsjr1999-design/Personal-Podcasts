@@ -75,3 +75,19 @@ def test_google_news_items_attributed_to_outlet():
     entry = {"title": "Story - WSJ", "link": "https://x", "source": {"title": "The Wall Street Journal"}}
     assert sources._normalize_entry(entry, "Google News")["source"] == "The Wall Street Journal"
     assert sources._normalize_entry({"title": "t", "link": "u"}, "Brewbound")["source"] == "Brewbound"
+
+
+def test_clustering_sees_only_shortlist(monkeypatch, tmp_path):
+    import ranking
+    seen = {}
+
+    def fake_cluster(arts, topic, client=None, model=None):
+        seen["n"] = len(arts)
+        return arts
+
+    monkeypatch.setattr(ranking, "cluster_and_rescore_corpus", fake_cluster)
+    arts = [_art(f"u{i}", f"story {i}") for i in range(120)]
+    profile = load_podcast_profile("proper-pack-daily")
+    picks, _ = ranking.rank_and_select(arts, profile, {"article_count": 5, "fetch_bodies": False},
+                                       client=None, podcasts_dir=tmp_path)
+    assert seen["n"] == 30 and len(picks) == 5

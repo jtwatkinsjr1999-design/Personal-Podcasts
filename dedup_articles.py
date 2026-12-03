@@ -206,7 +206,7 @@ def cluster_and_rescore_corpus(articles, topic_label, client=None, model=None):
         article_list.append({
             "index": i,
             "title": a.get("title", ""),
-            "summary": a.get("summary", "")[:150],
+            "summary": a.get("summary", "")[:120],
         })
 
     prompt = (
@@ -230,7 +230,7 @@ def cluster_and_rescore_corpus(articles, topic_label, client=None, model=None):
         try:
             response = client.messages.create(
                 model=model,
-                max_tokens=600,
+                max_tokens=1500,  # 600 truncated mid-JSON on ~100 articles
                 thinking=thinking_off(model),
                 messages=[{"role": "user", "content": prompt}],
             )

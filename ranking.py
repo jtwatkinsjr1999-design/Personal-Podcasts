@@ -31,6 +31,7 @@ SCORING_MODEL = os.getenv("CLAUDE_SCORING_MODEL", HAIKU_MODEL)
 SCORING_BATCH_SIZE = 40      # articles per Haiku call — batch, don't loop
 SUMMARY_SNIPPET_CHARS = 120  # prompt compression: titles carry most signal
 EVOLVING_BOOST = 2           # developing stories get a bump over cold items
+CLUSTER_SHORTLIST_MIN = 30   # never cluster fewer than this many top candidates
 
 
 def _profile_topics(profile):
@@ -154,10 +155,16 @@ def rank_and_select(articles, profile, plan, client=None, podcasts_dir=None):
             a["_boosted_score"] = a["_boosted_score"] + EVOLVING_BOOST
             a["_evolving"] = True
 
-    # 4. Suppress same-story duplicates within today's batch
-    scored = cluster_and_rescore_corpus(
-        scored, _profile_topics(profile), client=client, model=SCORING_MODEL
+    # 4. Suppress same-story duplicates within today's batch. Only the top
+    # candidates can be selected, so only they are clustered: a 100+ article
+    # prompt overflows the clustering reply and the step silently gives up.
+    # ponytail: cluster a score-ranked shortlist instead of paginating clusters.
+    scored.sort(key=lambda a: a.get("_boosted_score", 0), reverse=True)
+    shortlist_n = max(CLUSTER_SHORTLIST_MIN, plan["article_count"] * 4)
+    shortlist = cluster_and_rescore_corpus(
+        scored[:shortlist_n], _profile_topics(profile), client=client, model=SCORING_MODEL
     )
+    scored = shortlist + scored[shortlist_n:]
 
     # 5. Optional Cohere rerank for deep dives (returns None when disabled)
     count = plan["article_count"]
