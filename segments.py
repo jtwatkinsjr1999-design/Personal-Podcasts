@@ -65,6 +65,8 @@ def segment_profile(profile, seg):
         "title": f"{profile['title']} — {seg['title']}",
         "tagline": seg.get("focus") or seg["title"],
         "sources": seg.get("sources", {}),
+        # A segment may score stories with its own lens (e.g. straight news)
+        "editorial_lens": seg.get("editorial_lens") or profile.get("editorial_lens", ""),
     }
 
 

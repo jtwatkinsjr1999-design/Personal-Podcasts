@@ -10,8 +10,9 @@
 - **Cover art:** `shows/proper-pack-daily/cover.jpg`, rebuilt with `tools/make_cover.py` from the official logo in OneDrive Marketing/Branding/Logo.
 
 ### Decisions so far
-- One show, four segments with their own quotas: Packaging & Craft Beverage 6, Markets & Business 5, World 3, Milwaukee & Wisconsin 3. ~14–17 min.
-- Hosts are outside journalists briefing the founder. They never say "we/our" about Proper Pack or state facts about its sales or customers.
+- One show, four segments in this order, each with its own quota: Packaging & Craft Beverage 6, Milwaukee & Wisconsin 3, National: Markets & Business 5, Global 3. ~14–17 min.
+- Proper Pack is mentioned only in the Packaging segment. The other three are straight news with no tie-ins to Proper Pack (each segment has its own `editorial_lens`, used for ranking too).
+- Hosts are independent journalists, not Proper Pack staff. They never say "we/our" about Proper Pack or state facts about its sales or customers.
 - Politics reported neutrally.
 - EU packaging regulation left out (covered by the separate reg-monitor digest).
 - Fixes to the upstream repo: artifact commit step (commit before rebase), same-story clustering on a top-candidate shortlist (the full batch overflowed), Google News items credited to the real outlet.

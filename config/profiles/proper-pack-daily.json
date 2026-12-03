@@ -2,7 +2,7 @@
   "owner": "jeff",
   "enabled": true,
   "title": "Proper Pack Daily",
-  "tagline": "A weekday morning briefing: packaging and craft beverage, markets and business, the world, and Milwaukee",
+  "tagline": "A weekday morning briefing: packaging and craft beverage, then Milwaukee, national and global news",
   "sources": {
     "rss": [],
     "keywords": []
@@ -24,32 +24,8 @@
           "https://news.google.com/rss/search?q=%22aluminum+can%22+OR+%22aluminum+cans%22+OR+paperboard+tariff+OR+price+when%3A2d&hl=en-US&gl=US&ceid=US:en"
         ],
         "keywords": []
-      }
-    },
-    {
-      "title": "Markets & Business",
-      "focus": "Wall Street Journal-style business news: the economy, the Fed and rates, markets, major corporate moves, trade and tariffs, consumer spending, and small business conditions",
-      "stories": 5,
-      "sources": {
-        "rss": [
-          "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
-          "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
-          "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
-        ],
-        "keywords": []
-      }
-    },
-    {
-      "title": "World",
-      "focus": "The most significant world news of the day: geopolitics, conflicts, elections, and major events an informed businessperson should know",
-      "stories": 3,
-      "sources": {
-        "rss": [
-          "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-          "https://feeds.npr.org/1004/rss.xml"
-        ],
-        "keywords": []
-      }
+      },
+      "editorial_lens": "The listener runs a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). Rank highest what such a supplier most needs to know."
     },
     {
       "title": "Milwaukee & Wisconsin",
@@ -65,11 +41,39 @@
           "https://news.google.com/rss/search?q=Wisconsin+Legislature+OR+%22Gov.+Evers%22+OR+%22Milwaukee+Common+Council%22+OR+%22Milwaukee+County%22+when%3A2d&hl=en-US&gl=US&ceid=US:en"
         ],
         "keywords": []
-      }
+      },
+      "editorial_lens": "Straight news for a general business audience. Judge significance on its own merits, with no reference to any particular company or industry."
+    },
+    {
+      "title": "National: Markets & Business",
+      "focus": "Wall Street Journal-style business news: the economy, the Fed and rates, markets, major corporate moves, trade and tariffs, consumer spending, and small business conditions",
+      "stories": 5,
+      "sources": {
+        "rss": [
+          "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+          "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+          "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+        ],
+        "keywords": []
+      },
+      "editorial_lens": "Straight news for a general business audience. Judge significance on its own merits, with no reference to any particular company or industry."
+    },
+    {
+      "title": "Global",
+      "focus": "The most significant world news of the day: geopolitics, conflicts, elections, and major events an informed businessperson should know",
+      "stories": 3,
+      "sources": {
+        "rss": [
+          "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+          "https://feeds.npr.org/1004/rss.xml"
+        ],
+        "keywords": []
+      },
+      "editorial_lens": "Straight news for a general business audience. Judge significance on its own merits, with no reference to any particular company or industry."
     }
   ],
   "max_age_hours": 48,
-  "editorial_lens": "The listener is the founder of Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). Be brisk and businesslike, like a good morning business briefing. For each story give what happened and why it matters; when a story plausibly affects a small packaging supplier to craft beverage (input costs, tariffs, recycling and EPR rules, brewery health, retail sustainability demands, consumer spending), say how in one or two sentences. Never force a connection that isn't there. Cover politics neutrally: report what happened and what each side says, without taking a side. The hosts are independent journalists briefing the founder, not Proper Pack employees: never say \"we\", \"us\" or \"our customers\" about Proper Pack, and never state or guess facts about Proper Pack's own sales, customers or products. Frame relevance as \"for a can-carrier supplier\" or \"for Proper Pack\".",
+  "editorial_lens": "Proper Pack Daily is a brisk, businesslike morning news briefing presented by two independent journalists. The hosts do not work for Proper Pack: never say \"we\", \"us\" or \"our\" about Proper Pack or its customers, and never state or guess facts about Proper Pack's sales, customers or products. SEGMENT 1, Packaging & Craft Beverage, is the only place Proper Pack comes up: the listener runs Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). In that segment, after what happened, add a sentence on why it matters for a can-carrier supplier only when there is a real connection. From the Milwaukee & Wisconsin segment onward, deliver straight news: what happened, why it matters, who reported it. Do not mention Proper Pack, can carriers or packaging, and do not relate these stories to the listener's business. Cover politics neutrally: report what happened and what each side says, without taking a side.",
   "scope": "global",
   "region_hint": "",
   "cadence": "news",

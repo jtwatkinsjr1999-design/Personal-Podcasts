@@ -28,9 +28,9 @@ def test_segments_rank_separately_with_quotas(monkeypatch, tmp_path):
     feeds = {
         "Packaging & Craft Beverage": [_art(f"p{i}", f"PakTech carrier story {i}") for i in range(9)]
                                       + [_art("shared", "Tariff on aluminum cans")],
-        "Markets & Business": [_art(f"m{i}", f"Fed rates story {i}") for i in range(9)]
+        "National: Markets & Business": [_art(f"m{i}", f"Fed rates story {i}") for i in range(9)]
                               + [_art("shared", "Tariff on aluminum cans")],
-        "World": [_art(f"w{i}", f"World story {i}") for i in range(9)]
+        "Global": [_art(f"w{i}", f"World story {i}") for i in range(9)]
                  + [_art("stale", "Old world story", hours_old=200)],
         "Milwaukee & Wisconsin": [_art(f"k{i}", f"Milwaukee story {i}") for i in range(9)],
     }
@@ -48,8 +48,8 @@ def test_segments_rank_separately_with_quotas(monkeypatch, tmp_path):
     assert [len(by_seg[s["title"]]) for s in profile["segments"]] == \
         [s["stories"] for s in profile["segments"]]
     assert sum(u == "shared" for u in (a["url"] for a in selected)) <= 1
-    assert "shared" not in by_seg["Markets & Business"]
-    assert "stale" not in by_seg["World"]
+    assert "shared" not in by_seg["National: Markets & Business"]
+    assert "stale" not in by_seg["Global"]
     # Output stays grouped in segment order
     order = [a["_segment"] for a in selected]
     assert order == sorted(order, key=[s["title"] for s in profile["segments"]].index)
@@ -67,7 +67,7 @@ def test_prompts_group_by_segment_and_keep_trace_rules():
     block = pg._sources_block([
         {"title": "A", "_segment": "Packaging & Craft Beverage"},
         {"title": "B", "_segment": "Packaging & Craft Beverage"},
-        {"title": "C", "_segment": "World"},
+        {"title": "C", "_segment": "Global"},
     ])
     assert block.count("=== SEGMENT:") == 2
 
@@ -93,3 +93,12 @@ def test_clustering_sees_only_shortlist(monkeypatch, tmp_path):
     picks, _ = ranking.rank_and_select(arts, profile, {"article_count": 5, "fetch_bodies": False},
                                        client=None, podcasts_dir=tmp_path)
     assert seen["n"] == 30 and len(picks) == 5
+
+
+def test_segment_lens_overrides_show_lens():
+    profile = load_podcast_profile("proper-pack-daily")
+    by = {s["title"]: s for s in profile["segments"]}
+    assert "can carriers" in segments.segment_profile(profile, by["Packaging & Craft Beverage"])["editorial_lens"]
+    glob = segments.segment_profile(profile, by["Global"])["editorial_lens"]
+    assert "Proper Pack" not in glob and "carrier" not in glob
+    assert [s["title"] for s in profile["segments"]][0] == "Packaging & Craft Beverage"
