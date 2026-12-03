@@ -32,6 +32,7 @@ def test_segments_rank_separately_with_quotas(monkeypatch, tmp_path):
                               + [_art("shared", "Tariff on aluminum cans")],
         "World": [_art(f"w{i}", f"World story {i}") for i in range(9)]
                  + [_art("stale", "Old world story", hours_old=200)],
+        "Milwaukee & Wisconsin": [_art(f"k{i}", f"Milwaukee story {i}") for i in range(9)],
     }
     monkeypatch.setattr(segments.sources, "gather_feed_articles",
                         lambda sub: list(feeds[sub["title"].split(" — ", 1)[1]]))
@@ -44,7 +45,8 @@ def test_segments_rank_separately_with_quotas(monkeypatch, tmp_path):
     by_seg = {}
     for a in selected:
         by_seg.setdefault(a["_segment"], []).append(a["url"])
-    assert [len(by_seg[s["title"]]) for s in profile["segments"]] == [5, 5, 4]
+    assert [len(by_seg[s["title"]]) for s in profile["segments"]] == \
+        [s["stories"] for s in profile["segments"]]
     assert sum(u == "shared" for u in (a["url"] for a in selected)) <= 1
     assert "shared" not in by_seg["Markets & Business"]
     assert "stale" not in by_seg["World"]

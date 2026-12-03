@@ -2,7 +2,7 @@
   "owner": "jeff",
   "enabled": true,
   "title": "Proper Pack Daily",
-  "tagline": "A weekday morning briefing: packaging and craft beverage, markets and business, and the world",
+  "tagline": "A weekday morning briefing: packaging and craft beverage, markets and business, the world, and Milwaukee",
   "sources": {
     "rss": [],
     "keywords": []
@@ -10,12 +10,13 @@
   "segments": [
     {
       "title": "Packaging & Craft Beverage",
-      "focus": "News that matters to a small supplier of recyclable can carriers for craft breweries and cideries: beverage packaging, can carriers and PakTech, packaging EPR and recycling laws, aluminum and paperboard costs and tariffs, brewery and cidery openings, closures, and trends, non-alcoholic and THC beverages",
-      "stories": 5,
+      "focus": "News that matters to a small supplier of recyclable can carriers for craft breweries and cideries: beverage packaging, can carriers and competing carrier makers (PakTech, Earthrings, Hi-Cone, KeelClip), packaging EPR and recycling laws, aluminum and paperboard costs and tariffs, brewery and cidery openings, closures, and trends, non-alcoholic and THC beverages",
+      "stories": 6,
       "sources": {
         "rss": [
           "https://www.brewbound.com/feed",
           "https://www.packagingdive.com/feeds/news/",
+          "https://news.google.com/rss/search?q=PakTech+OR+Earthrings+OR+%22Hi-Cone%22+OR+KeelClip+OR+%22Graphic+Packaging%22+carrier+when%3A2d&hl=en-US&gl=US&ceid=US:en",
           "https://news.google.com/rss/search?q=PakTech+OR+%22can+carrier%22+OR+%22can+carriers%22+OR+%22six-pack+rings%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
           "https://news.google.com/rss/search?q=%22extended+producer+responsibility%22+packaging+when%3A2d&hl=en-US&gl=US&ceid=US:en",
           "https://news.google.com/rss/search?q=%22craft+beer%22+OR+%22craft+brewery%22+OR+%22craft+breweries%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
@@ -41,7 +42,7 @@
     {
       "title": "World",
       "focus": "The most significant world news of the day: geopolitics, conflicts, elections, and major events an informed businessperson should know",
-      "stories": 4,
+      "stories": 3,
       "sources": {
         "rss": [
           "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
@@ -49,15 +50,31 @@
         ],
         "keywords": []
       }
+    },
+    {
+      "title": "Milwaukee & Wisconsin",
+      "focus": "Milwaukee and Wisconsin local business and politics: companies, manufacturing, breweries, real estate and development, the economy, city and county government, the Legislature and the governor, and state policy that affects businesses. Report politics neutrally and factually.",
+      "stories": 3,
+      "sources": {
+        "rss": [
+          "https://biztimes.com/feed/",
+          "https://urbanmilwaukee.com/feed/",
+          "https://wisconsinexaminer.com/feed/",
+          "https://www.wpr.org/feed",
+          "https://news.google.com/rss/search?q=Milwaukee+business+OR+Milwaukee+economy+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+          "https://news.google.com/rss/search?q=Wisconsin+Legislature+OR+%22Gov.+Evers%22+OR+%22Milwaukee+Common+Council%22+OR+%22Milwaukee+County%22+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+        ],
+        "keywords": []
+      }
     }
   ],
   "max_age_hours": 48,
-  "editorial_lens": "The listener is the founder of Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). Be brisk and businesslike, like a good morning business briefing. For each story give what happened and why it matters; when a story plausibly affects a small packaging supplier to craft beverage (input costs, tariffs, recycling and EPR rules, brewery health, retail sustainability demands, consumer spending), say how in one or two sentences. Never force a connection that isn't there.",
+  "editorial_lens": "The listener is the founder of Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). Be brisk and businesslike, like a good morning business briefing. For each story give what happened and why it matters; when a story plausibly affects a small packaging supplier to craft beverage (input costs, tariffs, recycling and EPR rules, brewery health, retail sustainability demands, consumer spending), say how in one or two sentences. Never force a connection that isn't there. Cover politics neutrally: report what happened and what each side says, without taking a side.",
   "scope": "global",
   "region_hint": "",
   "cadence": "news",
   "depth": "titles",
-  "length_minutes": 15,
+  "length_minutes": 17,
   "schedule": "daily",
   "schedule_day": "monday",
   "search": {

@@ -1,12 +1,13 @@
 # Proper Pack Daily — setup
 
-A ~15-minute, two-host news briefing generated every weekday morning, in three segments:
+A ~17-minute, two-host news briefing generated every weekday morning, in four segments:
 
 | Segment | Stories | Sources |
 |---|---|---|
-| Packaging & Craft Beverage | 5 | Brewbound, Packaging Dive, and Google News searches for PakTech / can carriers, packaging EPR, craft beer, cider + NA + THC beverages, and aluminum can and paperboard prices or tariffs |
+| Packaging & Craft Beverage | 6 | Brewbound, Packaging Dive, and Google News searches for PakTech, Earthrings, Hi-Cone and KeelClip, can carriers, packaging EPR, craft beer, cider + NA + THC beverages, and aluminum can and paperboard prices or tariffs |
 | Markets & Business | 5 | WSJ Markets, WSJ US Business, WSJ Economy |
-| World | 4 | WSJ World News, NPR World |
+| World | 3 | WSJ World News, NPR World |
+| Milwaukee & Wisconsin | 3 | BizTimes, Urban Milwaukee, Wisconsin Examiner, WPR, and Google News searches for Milwaukee business and Wisconsin politics |
 
 Each segment is ranked on its own (so a slow packaging day still gets its 5 slots), stories older than 48 hours are dropped, and nothing the show has already covered is repeated. The hosts are told who the listener is and to say in a sentence or two when a story affects a small can-carrier supplier.
 
