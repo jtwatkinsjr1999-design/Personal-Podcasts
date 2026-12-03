@@ -12,11 +12,12 @@
 <itunes:name>Jeff Watkins</itunes:name>
 <itunes:email>jeff@theproperpack.com</itunes:email>
 </itunes:owner>
+<itunes:image href="https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/shows/proper-pack-daily/cover.jpg"/>
 <itunes:category text="Business"/>
 <itunes:category text="News"/>
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Thu, 03 Dec 2026 18:39:25 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 18:45:44 GMT</lastBuildDate>
 <trace:assessment version="1.0">
 <trace:producer url="https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/">Jeff Watkins</trace:producer>
 <trace:community>Single listener: the founder of Proper Pack LLC</trace:community>
