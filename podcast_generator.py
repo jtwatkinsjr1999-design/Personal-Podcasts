@@ -331,6 +331,11 @@ def build_system_prompt(profile, plan, psa_info=None):
         psa_structure=_psa_structure(psa_info),
         email=profile["email"],
     )
+    if profile.get("spoken_credits") is False:
+        # No on-air corrections plug or credits; the feed and show notes carry them.
+        structure = structure.replace(
+            f"Mention listeners can send corrections to {profile['email']}.",
+            "Do not mention corrections, email addresses, AI generation or credits on air.")
 
     system = Template(prompts["system_template"]).safe_substitute(
         title=profile["title"],
@@ -464,6 +469,10 @@ def append_spoken_disclosure(script, profile):
     the disclosure. This is TRACE enforcement obligation 4: the AI-generated
     nature is disclosed in audio, not just metadata.
     """
+    if profile.get("spoken_credits") is False:
+        # ponytail: per-show opt-out of spoken credits. The AI disclosure and
+        # corrections contact stay in the feed's TRACE block and show notes.
+        return script
     disclosure = trace_mod.spoken_disclosure(profile["trace"])
     hosts = load_hosts_config()
     first_host = next(iter(hosts.values()))

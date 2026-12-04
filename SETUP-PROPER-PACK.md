@@ -10,7 +10,9 @@
 - **Cover art:** `shows/proper-pack-daily/cover.jpg`, rebuilt with `tools/make_cover.py` from the official logo in OneDrive Marketing/Branding/Logo.
 
 ### Decisions so far
-- One show, four segments in this order, each with its own quota: Packaging & Craft Beverage 6, Milwaukee & Wisconsin 3, National: Markets & Business 5, Global 3. ~14–17 min.
+- One show, four segments in this order, each with its own quota: Packaging & Craft Beverage 4, Milwaukee & Wisconsin 2, National: Markets & Business 4, Global 2. ~15 min. (Cut from 17 stories on Dec 4: too information-dense to follow by ear.)
+- Pacing and tone rules live in the profile's `editorial_lens`: one main point and at most two numbers per story, a one-line takeaway, segment recaps; warm and upbeat, serious stories handled without dwelling, end segments on a constructive note.
+- No spoken credits or corrections plug (`"spoken_credits": false`). The AI disclosure and corrections email remain in the feed's TRACE block and the show notes; TRACE transparency self-score lowered 4 → 3 to match.
 - Proper Pack is mentioned only in the Packaging segment. The other three are straight news with no tie-ins to Proper Pack (each segment has its own `editorial_lens`, used for ranking too).
 - Hosts are independent journalists, not Proper Pack staff. They never say "we/our" about Proper Pack or state facts about its sales or customers.
 - Politics reported neutrally.

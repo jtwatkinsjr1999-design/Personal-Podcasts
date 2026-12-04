@@ -62,7 +62,7 @@ def test_prompts_group_by_segment_and_keep_trace_rules():
     assert "SEGMENTS:" in system and "1. Packaging & Craft Beverage" in system
     assert "Proper Pack" in system                 # editorial_lens override
     assert "SOURCE INTEGRITY" in system            # TRACE rules untouched
-    assert profile["email"] in system
+    assert "Do not mention corrections" in system  # spoken credits off for this show
 
     block = pg._sources_block([
         {"title": "A", "_segment": "Packaging & Craft Beverage"},
@@ -102,3 +102,18 @@ def test_segment_lens_overrides_show_lens():
     glob = segments.segment_profile(profile, by["Global"])["editorial_lens"]
     assert "Proper Pack" not in glob and "carrier" not in glob
     assert [s["title"] for s in profile["segments"]][0] == "Packaging & Craft Beverage"
+
+
+def test_spoken_credits_opt_out():
+    profile = load_podcast_profile("proper-pack-daily")
+    assert profile["spoken_credits"] is False
+    script = "**RILEY:** Bye."
+    assert pg.append_spoken_disclosure(script, profile) == script
+    system = pg.build_system_prompt(profile, build_episode_plan(profile))
+    assert "Do not mention corrections" in system
+    assert "Mention listeners can send corrections" not in system
+    # Feed-level TRACE disclosure is untouched
+    import trace as trace_mod
+    assert "AI-generated" in trace_mod.spoken_disclosure(profile["trace"])
+    sample = load_podcast_profile("sample")
+    assert "TRACE" in pg.append_spoken_disclosure(script, sample)

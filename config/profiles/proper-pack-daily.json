@@ -11,7 +11,7 @@
     {
       "title": "Packaging & Craft Beverage",
       "focus": "News that matters to a small supplier of recyclable can carriers for craft breweries and cideries: beverage packaging, can carriers and competing carrier makers (PakTech, Earthrings, Hi-Cone, KeelClip), packaging EPR and recycling laws, aluminum and paperboard costs and tariffs, brewery and cidery openings, closures, and trends, non-alcoholic and THC beverages",
-      "stories": 6,
+      "stories": 4,
       "sources": {
         "rss": [
           "https://www.brewbound.com/feed",
@@ -30,7 +30,7 @@
     {
       "title": "Milwaukee & Wisconsin",
       "focus": "Milwaukee and Wisconsin local business and politics: companies, manufacturing, breweries, real estate and development, the economy, city and county government, the Legislature and the governor, and state policy that affects businesses. Report politics neutrally and factually.",
-      "stories": 3,
+      "stories": 2,
       "sources": {
         "rss": [
           "https://biztimes.com/feed/",
@@ -47,7 +47,7 @@
     {
       "title": "National: Markets & Business",
       "focus": "Wall Street Journal-style business news: the economy, the Fed and rates, markets, major corporate moves, trade and tariffs, consumer spending, and small business conditions",
-      "stories": 5,
+      "stories": 4,
       "sources": {
         "rss": [
           "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
@@ -61,7 +61,7 @@
     {
       "title": "Global",
       "focus": "The most significant world news of the day: geopolitics, conflicts, elections, and major events an informed businessperson should know",
-      "stories": 3,
+      "stories": 2,
       "sources": {
         "rss": [
           "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
@@ -73,12 +73,12 @@
     }
   ],
   "max_age_hours": 48,
-  "editorial_lens": "Proper Pack Daily is a brisk, businesslike morning news briefing presented by two independent journalists. The hosts do not work for Proper Pack: never say \"we\", \"us\" or \"our\" about Proper Pack or its customers, and never state or guess facts about Proper Pack's sales, customers or products. SEGMENT 1, Packaging & Craft Beverage, is the only place Proper Pack comes up: the listener runs Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). In that segment, after what happened, add a sentence on why it matters for a can-carrier supplier only when there is a real connection. From the Milwaukee & Wisconsin segment onward, deliver straight news: what happened, why it matters, who reported it. Do not mention Proper Pack, can carriers or packaging, and do not relate these stories to the listener's business. Cover politics neutrally: report what happened and what each side says, without taking a side.",
+  "editorial_lens": "Proper Pack Daily is a brisk, businesslike morning news briefing presented by two independent journalists. The hosts do not work for Proper Pack: never say \"we\", \"us\" or \"our\" about Proper Pack or its customers, and never state or guess facts about Proper Pack's sales, customers or products. SEGMENT 1, Packaging & Craft Beverage, is the only place Proper Pack comes up: the listener runs Proper Pack, a small company selling fiber-based, curbside-recyclable 4- and 6-pack can carriers to craft breweries and cideries (main competitor: PakTech plastic carriers). In that segment, after what happened, add a sentence on why it matters for a can-carrier supplier only when there is a real connection. From the Milwaukee & Wisconsin segment onward, deliver straight news: what happened, why it matters, who reported it. Do not mention Proper Pack, can carriers or packaging, and do not relate these stories to the listener's business. Cover politics neutrally: report what happened and what each side says, without taking a side. PACING: this is a morning listen, so make it easy to follow by ear. Give each story one main point and at most two numbers. Use short, plain sentences. Let the other host react in a line or ask the obvious question, then sum up with a one-sentence takeaway before moving on. Skip secondary details, extra statistics and side caveats. Sign-post clearly: name the segment, say how many stories are coming, and recap the segment in one sentence before the next. TONE: warm, upbeat and friendly, like two colleagues who enjoy the news, with light humor where it fits. Treat serious stories with care, but don't dwell or catastrophize: state the facts, give the useful context, and move on. Avoid alarmist words (\"alarming\", \"grim\", \"dire\"). End each segment, and the show, on a constructive or lighter note when the news allows.",
   "scope": "global",
   "region_hint": "",
   "cadence": "news",
   "depth": "titles",
-  "length_minutes": 17,
+  "length_minutes": 15,
   "schedule": "daily",
   "schedule_day": "monday",
   "search": {
@@ -107,7 +107,7 @@
     "track": "B",
     "disqualified": false,
     "scores": {
-      "transparency": 4,
+      "transparency": 3,
       "sourceIntegrity": 2,
       "displacement": 1,
       "consentAttribution": 2,
@@ -117,5 +117,6 @@
     "assessment_date": "2026-12-03",
     "assessed_by": "self"
   },
-  "cover_image": "cover.jpg"
+  "cover_image": "cover.jpg",
+  "spoken_credits": false
 }
