@@ -7,6 +7,10 @@ on:
     # checks its own profile's schedule; the in-repo idempotency guard
     # (episode_exists_for_period) makes duplicate triggers safe.
     - cron: "30 10 * * 1-5"
+    # Backups: GitHub can drop scheduled triggers under load. If the first slot
+    # already published today's episode, these exit at the idempotency check.
+    - cron: "47 11 * * 1-5"
+    - cron: "17 13 * * 1-5"
   workflow_dispatch:
     inputs:
       profile:
@@ -97,6 +101,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Generate episode
+        id: generate
         if: steps.schedule.outputs.due == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -123,8 +128,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add shows/
-          if git diff --cached --quiet; then
-            echo "No new artifacts to commit"
+          # Commit only if an episode was produced, or the run failed (keep its log).
+          # A backup slot that found today's episode already published changes nothing.
+          if git diff --cached --quiet || { [ "${{ steps.generate.outcome }}" = "success" ] && \
+               ! git diff --cached --name-only | grep -q "/podcasts/"; }; then
+            echo "No new episode to commit"
+            git reset -q && git checkout -q -- shows/ 2>/dev/null || true
           else
             # Commit first: git refuses to rebase with staged changes.
             git commit -m "Episode: ${{ matrix.profile }} $(date -u +%F)"
