@@ -2,213 +2,235 @@
 ============================================================
 ✅ TRACE gate passed: 12/20 (Adequate), track B
 📐 Plan: news, 12 articles, ~2250 words, fetch_bodies=False
-📥 [Packaging & Craft Beverage] 135 candidate articles
-📚 Loaded 70 articles from last 8 days
-  ✅ Filtered: 132 articles
+📥 [Packaging & Craft Beverage] 139 candidate articles
+📚 Loaded 82 articles from last 8 days
+  ✅ Filtered: 136 articles
   🔄 Evolving stories: 0 updates to previous coverage
   ⏭️  Skipped: 3 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=5900 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6450 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6457 output_tokens=569
-  [api] relevance scoring: 12 articles, input_tokens=2297 output_tokens=177
-  [api] story clustering: 30 articles, input_tokens=4550 output_tokens=182
-  🔗 Cluster "Big Ditch acquires Community Beer Works/Thin Man brands": canonical="Big Ditch buys Community Beer Works and Thin Man brands - Cl", suppressed 3 duplicate(s)
-  🔗 Cluster "Beer volume and wholesaler purchase declines": canonical="Beer Institute: Q4 Beer Volume Continues to Fall; Updated TT", suppressed 1 duplicate(s)
-📥 [Milwaukee & Wisconsin] 171 candidate articles
-📚 Loaded 70 articles from last 8 days
-  ✅ Filtered: 170 articles
-  🔄 Evolving stories: 1 updates to previous coverage
-  ⏭️  Skipped: 1 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=3739 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=4305 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6262 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6335 output_tokens=569
-  [api] relevance scoring: 10 articles, input_tokens=1879 output_tokens=149
-  [api] story clustering: 30 articles, input_tokens=4019 output_tokens=243
-  🔗 Cluster "Samsung acquires Modexus Solutions": canonical="Samsung reaches agreement to acquire Modexus Solutions for $", suppressed 4 duplicate(s)
-  🔗 Cluster "Microsoft Sturtevant data center plans": canonical="Microsoft details plans for Sturtevant data center project", suppressed 2 duplicate(s)
-  🔗 Cluster "Wisconsin outdoor recreation record revenue": canonical="Gov. Evers Announces Wisconsin’s Outdoor Recreation Industry", suppressed 2 duplicate(s)
-  🔗 Cluster "ATV/UTV open container ban": canonical="Rule banning open alcohol on ATV/UTVs heads to Legislature, ", suppressed 2 duplicate(s)
-  🔗 Cluster "Crowley taps Milwaukee County staff for governor's office": canonical="Crowley Taps Milwaukee County Staffers for Governor’s Office", suppressed 4 duplicate(s)
-  🔗 Cluster "Wisconsin Supreme Court April race lacks conservative": canonical="Brunette Drops Out of Supreme Court Race, Endorses Colón", suppressed 1 duplicate(s)
-📥 [National: Markets & Business] 103 candidate articles
-📚 Loaded 70 articles from last 8 days
-  ✅ Filtered: 99 articles
+  [api] relevance scoring: 40 articles, input_tokens=5884 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6424 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6566 output_tokens=569
+  [api] relevance scoring: 16 articles, input_tokens=2927 output_tokens=233
+  [api] story clustering: 30 articles, input_tokens=4631 output_tokens=249
+  🔗 Cluster "Federal hemp THC drink ban": canonical="As beer sales slide, NC brewers brace for loss of THC drinks", suppressed 4 duplicate(s)
+  🔗 Cluster "Craft beer industry struggles 2026": canonical="2026: A Difficult Year For Craft Beer - American Craft Beer", suppressed 2 duplicate(s)
+  🔗 Cluster "Dax Shepard Ted Segers shutdown": canonical="Dax Shepard pulls plug on Ted Segers, his non-alcoholic beer", suppressed 1 duplicate(s)
+  🔗 Cluster "Delhi deposit refund scheme approved": canonical="Delhi Cabinet approves deposit refund scheme, consumers to g", suppressed 2 duplicate(s)
+  🔗 Cluster "Packaging EPR fees and obligations": canonical="Is Your Food Manufacturing Operation Ready for EPR? - Food E", suppressed 1 duplicate(s)
+  🔗 Cluster "Craft brewers diversifying beyond beer": canonical="About One in Four U.S. Craft Breweries Now Makes Products Be", suppressed 1 duplicate(s)
+  🔗 Cluster "Beer Institute Q3 shipment data": canonical="Beer Institute: Q4 Beer Volume Continues to Fall; Updated TT", suppressed 1 duplicate(s)
+📥 [Milwaukee & Wisconsin] 178 candidate articles
+📚 Loaded 82 articles from last 8 days
+  ✅ Filtered: 178 articles
   🔄 Evolving stories: 0 updates to previous coverage
-  ⏭️  Skipped: 4 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=3392 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=3650 output_tokens=569
-  [api] relevance scoring: 19 articles, input_tokens=2052 output_tokens=275
-  [api] story clustering: 30 articles, input_tokens=2914 output_tokens=535
-  🔗 Cluster "Fed raises rates, signals more hikes": canonical="Fed Signals a Longer Inflation Fight With Another Rate Hike", suppressed 8 duplicate(s)
-  🔗 Cluster "Warsh defends Fed inflation record": canonical="Stock Market Today: Warsh Defends Fed Inflation Record After", suppressed 1 duplicate(s)
-  🔗 Cluster "Trump pressure on Fed for rate cuts": canonical="A top aide to President Trump emailed the Federal Reserve’s ", suppressed 1 duplicate(s)
-  🔗 Cluster "Nvidia Jensen Huang pay cut": canonical="Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuse", suppressed 1 duplicate(s)
-  🔗 Cluster "AI stock selloff": canonical="Investors Are Fleeing the Hottest AI Stocks—and the Selloff ", suppressed 1 duplicate(s)
-  🔗 Cluster "Iran war and shadow tankers": canonical="Oil Little Changed Amid Gulf Shipping Risks and Rising Stock", suppressed 1 duplicate(s)
-📥 [Global] 44 candidate articles
-📚 Loaded 70 articles from last 8 days
-  ✅ Filtered: 42 articles
-  🔄 Evolving stories: 1 updates to previous coverage
+  ⏭️  Skipped: 0 exact duplicates
+  [api] relevance scoring: 40 articles, input_tokens=3762 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=4569 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6195 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6350 output_tokens=569
+  [api] relevance scoring: 18 articles, input_tokens=3158 output_tokens=261
+  [api] story clustering: 30 articles, input_tokens=3963 output_tokens=195
+  🔗 Cluster "LiveWire Chapter 11 bankruptcy": canonical="Harley-Davidson’s EV spinoff LiveWire files for Chapter 11 b", suppressed 3 duplicate(s)
+  🔗 Cluster "I-794 WisDOT preferred alternative": canonical="WisDOT wants to rebuild I-794 in place, with modifications", suppressed 7 duplicate(s)
+  🔗 Cluster "Microsoft Sturtevant data center": canonical="Microsoft details plans for Sturtevant data center project", suppressed 1 duplicate(s)
+  🔗 Cluster "Milwaukee water rate increase": canonical="Water bills could increase for Milwaukee residents under rec", suppressed 1 duplicate(s)
+  🔗 Cluster "Wisconsin unemployment portal hack": canonical="Hack leads Wisconsin to shut online unemployment claims port", suppressed 1 duplicate(s)
+📥 [National: Markets & Business] 98 candidate articles
+📚 Loaded 82 articles from last 8 days
+  ✅ Filtered: 96 articles
+  🔄 Evolving stories: 0 updates to previous coverage
   ⏭️  Skipped: 2 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=3804 output_tokens=569
-  [api] relevance scoring: 2 articles, input_tokens=428 output_tokens=37
-  [api] story clustering: 30 articles, input_tokens=2907 output_tokens=170
+  [api] relevance scoring: 40 articles, input_tokens=3575 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=3737 output_tokens=569
+  [api] relevance scoring: 16 articles, input_tokens=1710 output_tokens=233
+  [api] story clustering: 30 articles, input_tokens=2938 output_tokens=345
+  🔗 Cluster "Nov CPI inflation report stock selloff": canonical="Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Dat", suppressed 2 duplicate(s)
+  🔗 Cluster "Fed raises rates, Warsh press conference": canonical="Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride", suppressed 5 duplicate(s)
+  🔗 Cluster "Fed's rate-hike dilemma newsletter piece": canonical="The Fed’s New Headache: Cooling a Boom Without Triggering a ", suppressed 1 duplicate(s)
+  🔗 Cluster "Treasury yield curve flattening": canonical="Treasury Yield Curve Flattens as Markets Brace for Fed Hikes", suppressed 1 duplicate(s)
+  🔗 Cluster "Asian markets and Nikkei tech selloff": canonical="Asian Markets Slide as Tech Selloff, Fed Concerns Weigh", suppressed 1 duplicate(s)
+  🔗 Cluster "Oil prices amid Mideast supply": canonical="Oil Declines; Robust Supply Expectations Likely Offset Midea", suppressed 2 duplicate(s)
+📥 [Global] 39 candidate articles
+📚 Loaded 82 articles from last 8 days
+  ✅ Filtered: 38 articles
+  🔄 Evolving stories: 0 updates to previous coverage
+  ⏭️  Skipped: 1 exact duplicates
+  [api] relevance scoring: 38 articles, input_tokens=3563 output_tokens=541
+  [api] story clustering: 30 articles, input_tokens=2911 output_tokens=196
+  🔗 Cluster "Israel new government under Eisenkot": canonical="Israeli Lawmakers Vote to Oust Netanyahu From Power", suppressed 3 duplicate(s)
+  🔗 Cluster "Putin year-end news conference": canonical="Putin Says Russia Is Adding Weapons to NATO’s Border as He R", suppressed 1 duplicate(s)
+  🔗 Cluster "Megaspeed and Nvidia chip diversion": canonical="SCOTUS to weigh third-country deportation policy. And, CEO a", suppressed 1 duplicate(s)
   🔗 Cluster "Houthi strike on Saudi skyscraper": canonical="Iran-backed Houthi rebels strike skyscraper in Saudi capital", suppressed 1 duplicate(s)
-  🔗 Cluster "Far-right party leads German state": canonical="A far-right party will lead a German state for the first tim", suppressed 1 duplicate(s)
-  🔗 Cluster "Chinese executive Megaspeed chip case": canonical="SCOTUS to weigh third-country deportation policy. And, CEO a", suppressed 1 duplicate(s)
-  🔗 Cluster "Houthi attacks destabilizing Middle East": canonical="The Houthis Are Destabilizing the Middle East. Who Are They?", suppressed 1 duplicate(s)
-  🔗 Cluster "Russian tactics attacking Kyiv": canonical="New Russian tactics have killed Ukrainians, damaged building", suppressed 1 duplicate(s)
 🏆 Selected 12 stories:
-   [9] Packaging & Craft Beverage | Sweep launches US packaging EPR tool that forecasts fees - Recycling Today
-   [9] Packaging & Craft Beverage | Tariffs, recycling legislation headline plastics policy outlook for 2027 - 
-   [8] Packaging & Craft Beverage | Companies That Use Less Plastic Are Cutting Costs Ahead of New Packaging Fe
-   [8] Packaging & Craft Beverage | Self-cooling Cool>can shown at London Packaging Week - Packaging South Asia
-   [9] Milwaukee & Wisconsin | Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion
-   [9] Milwaukee & Wisconsin | Gov. Evers Announces Wisconsin’s Outdoor Recreation Industry Adds Another R
-   [10] National: Markets & Business | Fed Signals a Longer Inflation Fight With Another Rate Hike
-   [9] National: Markets & Business | The Fed signaled a longer inflation fight with another rate hike, and the A
-   [8] National: Markets & Business | Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue
-   [8] National: Markets & Business | A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour
-   [10] Global | Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outl
-   [8] Global | The Houthis Are Destabilizing the Middle East. Who Are They?
+   [8] Packaging & Craft Beverage | Is Your Food Manufacturing Operation Ready for EPR? - Food Engineering Maga
+   [8] Packaging & Craft Beverage | As beer sales slide, NC brewers brace for loss of THC drinks to Friday’s he
+   [7] Packaging & Craft Beverage | 2026: A Difficult Year For Craft Beer - American Craft Beer
+   [7] Packaging & Craft Beverage | About One in Four U.S. Craft Breweries Now Makes Products Beyond Beer - Vin
+   [9] Milwaukee & Wisconsin | Harley-Davidson’s EV spinoff LiveWire files for Chapter 11 bankruptcy
+   [8] Milwaukee & Wisconsin | WisDOT wants to rebuild I-794 in place, with modifications
+   [9] National: Markets & Business | Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-H
+   [9] National: Markets & Business | Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride
+   [9] National: Markets & Business | The Fed’s New Headache: Cooling a Boom Without Triggering a Bust
+   [8] National: Markets & Business | Treasury Yield Curve Flattens as Markets Brace for Fed Hikes
+   [9] Global | Israeli Lawmakers Vote to Oust Netanyahu From Power
+   [8] Global | Putin Says Russia Is Adding Weapons to NATO’s Border as He Rattles Nuclear 
   Generating news script (~2250 words) with claude-sonnet-5...
-  [api] 2026-12-10T01:05:40+00:00 service=claude-script input_tokens=7317
+  [api] 2026-12-11T03:48:06+00:00 service=claude-script input_tokens=6753
   Polishing + fact-checking script...
-  [api] 2026-12-10T01:06:14+00:00 service=claude-polish input_tokens=7014
-💾 Saved script: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_script_2026-12-10.txt
-📋 Saved citations: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/citations_2026-12-10.json
+  [api] 2026-12-11T03:49:02+00:00 service=claude-polish input_tokens=7511
+💾 Saved script: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_script_2026-12-11.txt
+📋 Saved citations: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/citations_2026-12-11.json
 📊 Generating audio with music interludes...
-🎭 Parsed script into segments: welcome=4, news=50, spotlight=0, deep_dive=0
+🎭 Parsed script into segments: welcome=4, news=59, spotlight=0, deep_dive=0
   🎤 Generating welcome section...
-    riley: 24 chars
-  [api] 2026-12-10T01:06:18+00:00 service=openai-tts chars=24
-    casey: 64 chars
-  [api] 2026-12-10T01:06:23+00:00 service=openai-tts chars=64
-    riley: 195 chars
-  [api] 2026-12-10T01:06:25+00:00 service=openai-tts chars=195
+    riley: 58 chars
+  [api] 2026-12-11T03:49:05+00:00 service=openai-tts chars=58
+  ⚠️  TTS duration check: expected ~4s for 11 words, got 3s (76%) — possible word omission
+    casey: 138 chars
+  [api] 2026-12-11T03:49:07+00:00 service=openai-tts chars=138
+  ⚠️  TTS duration check: expected ~10s for 27 words, got 8s (78%) — possible word omission
+    riley: 190 chars
+  [api] 2026-12-11T03:49:11+00:00 service=openai-tts chars=190
     casey: 18 chars
-  [api] 2026-12-10T01:06:26+00:00 service=openai-tts chars=18
+  [api] 2026-12-11T03:49:12+00:00 service=openai-tts chars=18
   📰 Generating news section...
-    riley: 54 chars
-  [api] 2026-12-10T01:06:28+00:00 service=openai-tts chars=54
-    casey: 238 chars
-  [api] 2026-12-10T01:06:30+00:00 service=openai-tts chars=238
-    riley: 66 chars
-  [api] 2026-12-10T01:06:32+00:00 service=openai-tts chars=66
-  ⚠️  TTS duration check: expected ~5s for 14 words, got 3s (65%) — possible word omission
-    casey: 237 chars
-  [api] 2026-12-10T01:06:34+00:00 service=openai-tts chars=237
-    riley: 161 chars
-  [api] 2026-12-10T01:06:37+00:00 service=openai-tts chars=161
-    casey: 23 chars
-  [api] 2026-12-10T01:06:38+00:00 service=openai-tts chars=23
-    riley: 236 chars
-  [api] 2026-12-10T01:06:40+00:00 service=openai-tts chars=236
-    casey: 178 chars
-  [api] 2026-12-10T01:06:42+00:00 service=openai-tts chars=178
-    riley: 70 chars
-  [api] 2026-12-10T01:06:44+00:00 service=openai-tts chars=70
-  ⚠️  TTS duration check: expected ~5s for 13 words, got 4s (79%) — possible word omission
-    casey: 363 chars
-  [api] 2026-12-10T01:06:47+00:00 service=openai-tts chars=363
-    riley: 39 chars
-  [api] 2026-12-10T01:06:49+00:00 service=openai-tts chars=39
-    casey: 144 chars
-  [api] 2026-12-10T01:06:52+00:00 service=openai-tts chars=144
-    riley: 38 chars
-  [api] 2026-12-10T01:06:56+00:00 service=openai-tts chars=38
-    casey: 178 chars
-  [api] 2026-12-10T01:06:58+00:00 service=openai-tts chars=178
-  ⚠️  TTS duration check: expected ~14s for 35 words, got 11s (80%) — possible word omission
-    riley: 195 chars
-  [api] 2026-12-10T01:07:01+00:00 service=openai-tts chars=195
-    casey: 46 chars
-  [api] 2026-12-10T01:07:02+00:00 service=openai-tts chars=46
-    riley: 249 chars
-  [api] 2026-12-10T01:07:04+00:00 service=openai-tts chars=249
-    casey: 32 chars
-  [api] 2026-12-10T01:07:05+00:00 service=openai-tts chars=32
-    riley: 135 chars
-  [api] 2026-12-10T01:07:06+00:00 service=openai-tts chars=135
-    casey: 92 chars
-  [api] 2026-12-10T01:07:08+00:00 service=openai-tts chars=92
-  ⚠️  TTS duration check: expected ~7s for 18 words, got 5s (78%) — possible word omission
+    riley: 67 chars
+  [api] 2026-12-11T03:49:14+00:00 service=openai-tts chars=67
+    casey: 254 chars
+  [api] 2026-12-11T03:49:15+00:00 service=openai-tts chars=254
+    riley: 43 chars
+  [api] 2026-12-11T03:49:18+00:00 service=openai-tts chars=43
+    casey: 447 chars
+  [api] 2026-12-11T03:49:20+00:00 service=openai-tts chars=447
+    riley: 129 chars
+  [api] 2026-12-11T03:49:22+00:00 service=openai-tts chars=129
+    casey: 305 chars
+  [api] 2026-12-11T03:49:24+00:00 service=openai-tts chars=305
     riley: 77 chars
-  [api] 2026-12-10T01:07:10+00:00 service=openai-tts chars=77
-    casey: 180 chars
-  [api] 2026-12-10T01:07:12+00:00 service=openai-tts chars=180
-    riley: 52 chars
-  [api] 2026-12-10T01:07:15+00:00 service=openai-tts chars=52
-    casey: 144 chars
-  [api] 2026-12-10T01:07:16+00:00 service=openai-tts chars=144
-    riley: 155 chars
-  [api] 2026-12-10T01:07:19+00:00 service=openai-tts chars=155
-    casey: 54 chars
-  [api] 2026-12-10T01:07:21+00:00 service=openai-tts chars=54
-    riley: 137 chars
-  [api] 2026-12-10T01:07:25+00:00 service=openai-tts chars=137
-    casey: 24 chars
-  [api] 2026-12-10T01:07:26+00:00 service=openai-tts chars=24
-    riley: 256 chars
-  [api] 2026-12-10T01:07:29+00:00 service=openai-tts chars=256
-    casey: 90 chars
-  [api] 2026-12-10T01:07:31+00:00 service=openai-tts chars=90
-    riley: 88 chars
-  [api] 2026-12-10T01:07:34+00:00 service=openai-tts chars=88
-  ⚠️  TTS duration check: expected ~6s for 17 words, got 5s (74%) — possible word omission
-    casey: 240 chars
-  [api] 2026-12-10T01:07:35+00:00 service=openai-tts chars=240
-    riley: 23 chars
-  [api] 2026-12-10T01:07:37+00:00 service=openai-tts chars=23
-    casey: 126 chars
-  [api] 2026-12-10T01:07:39+00:00 service=openai-tts chars=126
-    riley: 160 chars
-  [api] 2026-12-10T01:07:41+00:00 service=openai-tts chars=160
-    casey: 61 chars
-  [api] 2026-12-10T01:07:43+00:00 service=openai-tts chars=61
-    riley: 180 chars
-  [api] 2026-12-10T01:07:45+00:00 service=openai-tts chars=180
-    casey: 124 chars
-  [api] 2026-12-10T01:07:48+00:00 service=openai-tts chars=124
-    riley: 30 chars
-  [api] 2026-12-10T01:07:49+00:00 service=openai-tts chars=30
-    casey: 121 chars
-  [api] 2026-12-10T01:07:51+00:00 service=openai-tts chars=121
-    riley: 26 chars
-  [api] 2026-12-10T01:07:53+00:00 service=openai-tts chars=26
-    casey: 187 chars
-  [api] 2026-12-10T01:07:56+00:00 service=openai-tts chars=187
-    riley: 202 chars
-  [api] 2026-12-10T01:07:57+00:00 service=openai-tts chars=202
-  ⚠️  TTS duration check: expected ~15s for 38 words, got 12s (80%) — possible word omission
-    casey: 61 chars
-  [api] 2026-12-10T01:08:00+00:00 service=openai-tts chars=61
-  ⚠️  TTS duration check: expected ~5s for 13 words, got 3s (68%) — possible word omission
-    riley: 127 chars
-  [api] 2026-12-10T01:08:01+00:00 service=openai-tts chars=127
-    casey: 88 chars
-  [api] 2026-12-10T01:08:02+00:00 service=openai-tts chars=88
-    riley: 26 chars
-  [api] 2026-12-10T01:08:04+00:00 service=openai-tts chars=26
-    casey: 156 chars
-  [api] 2026-12-10T01:08:06+00:00 service=openai-tts chars=156
+  [api] 2026-12-11T03:49:26+00:00 service=openai-tts chars=77
+    casey: 255 chars
+  [api] 2026-12-11T03:49:28+00:00 service=openai-tts chars=255
+    riley: 108 chars
+  [api] 2026-12-11T03:49:31+00:00 service=openai-tts chars=108
+    casey: 163 chars
+  [api] 2026-12-11T03:49:33+00:00 service=openai-tts chars=163
+    riley: 58 chars
+  [api] 2026-12-11T03:49:36+00:00 service=openai-tts chars=58
+  ⚠️  TTS duration check: expected ~4s for 12 words, got 3s (76%) — possible word omission
+    casey: 222 chars
+  [api] 2026-12-11T03:49:38+00:00 service=openai-tts chars=222
     riley: 54 chars
-  [api] 2026-12-10T01:08:07+00:00 service=openai-tts chars=54
-  ⚠️  TTS duration check: expected ~4s for 12 words, got 2s (60%) — possible word omission
-    casey: 21 chars
-  [api] 2026-12-10T01:08:08+00:00 service=openai-tts chars=21
-  [api] 2026-12-10T01:08:10+00:00 service=openai-tts chars=139
+  [api] 2026-12-11T03:49:41+00:00 service=openai-tts chars=54
+  ⚠️  TTS duration check: expected ~4s for 11 words, got 3s (73%) — possible word omission
+    casey: 256 chars
+  [api] 2026-12-11T03:49:44+00:00 service=openai-tts chars=256
+    riley: 96 chars
+  [api] 2026-12-11T03:49:48+00:00 service=openai-tts chars=96
+    casey: 196 chars
+  [api] 2026-12-11T03:49:50+00:00 service=openai-tts chars=196
+    riley: 182 chars
+  [api] 2026-12-11T03:49:52+00:00 service=openai-tts chars=182
+    casey: 62 chars
+  [api] 2026-12-11T03:49:55+00:00 service=openai-tts chars=62
+    riley: 32 chars
+  [api] 2026-12-11T03:49:57+00:00 service=openai-tts chars=32
+    casey: 202 chars
+  [api] 2026-12-11T03:50:00+00:00 service=openai-tts chars=202
+    riley: 121 chars
+  [api] 2026-12-11T03:50:02+00:00 service=openai-tts chars=121
+    casey: 231 chars
+  [api] 2026-12-11T03:50:05+00:00 service=openai-tts chars=231
+    riley: 89 chars
+  [api] 2026-12-11T03:50:06+00:00 service=openai-tts chars=89
+    casey: 221 chars
+  [api] 2026-12-11T03:50:08+00:00 service=openai-tts chars=221
+    riley: 28 chars
+  [api] 2026-12-11T03:50:10+00:00 service=openai-tts chars=28
+    casey: 241 chars
+  [api] 2026-12-11T03:50:12+00:00 service=openai-tts chars=241
+    riley: 120 chars
+  [api] 2026-12-11T03:50:14+00:00 service=openai-tts chars=120
+    casey: 121 chars
+  [api] 2026-12-11T03:50:16+00:00 service=openai-tts chars=121
+    riley: 151 chars
+  [api] 2026-12-11T03:50:19+00:00 service=openai-tts chars=151
+    casey: 80 chars
+  [api] 2026-12-11T03:50:21+00:00 service=openai-tts chars=80
+    riley: 213 chars
+  [api] 2026-12-11T03:50:24+00:00 service=openai-tts chars=213
+    casey: 94 chars
+  [api] 2026-12-11T03:50:27+00:00 service=openai-tts chars=94
+    riley: 198 chars
+  [api] 2026-12-11T03:50:30+00:00 service=openai-tts chars=198
+    casey: 108 chars
+  [api] 2026-12-11T03:50:31+00:00 service=openai-tts chars=108
+  ⚠️  TTS duration check: expected ~9s for 23 words, got 6s (73%) — possible word omission
+    riley: 248 chars
+  [api] 2026-12-11T03:50:33+00:00 service=openai-tts chars=248
+    casey: 134 chars
+  [api] 2026-12-11T03:50:34+00:00 service=openai-tts chars=134
+  ⚠️  TTS duration check: expected ~10s for 26 words, got 8s (80%) — possible word omission
+    riley: 302 chars
+  [api] 2026-12-11T03:50:36+00:00 service=openai-tts chars=302
+    casey: 45 chars
+  [api] 2026-12-11T03:50:38+00:00 service=openai-tts chars=45
+    riley: 190 chars
+  [api] 2026-12-11T03:50:41+00:00 service=openai-tts chars=190
+    casey: 35 chars
+  [api] 2026-12-11T03:50:43+00:00 service=openai-tts chars=35
+    riley: 265 chars
+  [api] 2026-12-11T03:50:45+00:00 service=openai-tts chars=265
+    casey: 84 chars
+  [api] 2026-12-11T03:50:46+00:00 service=openai-tts chars=84
+    riley: 209 chars
+  [api] 2026-12-11T03:50:48+00:00 service=openai-tts chars=209
+    casey: 68 chars
+  [api] 2026-12-11T03:50:50+00:00 service=openai-tts chars=68
+  ⚠️  TTS duration check: expected ~5s for 14 words, got 4s (75%) — possible word omission
+    riley: 20 chars
+  [api] 2026-12-11T03:50:52+00:00 service=openai-tts chars=20
+    casey: 185 chars
+  [api] 2026-12-11T03:50:54+00:00 service=openai-tts chars=185
+    riley: 62 chars
+  [api] 2026-12-11T03:50:56+00:00 service=openai-tts chars=62
+  ⚠️  TTS duration check: expected ~5s for 13 words, got 3s (60%) — possible word omission
+    casey: 227 chars
+  [api] 2026-12-11T03:50:58+00:00 service=openai-tts chars=227
+    riley: 144 chars
+  [api] 2026-12-11T03:51:00+00:00 service=openai-tts chars=144
+    casey: 148 chars
+  [api] 2026-12-11T03:51:03+00:00 service=openai-tts chars=148
+    riley: 37 chars
+  [api] 2026-12-11T03:51:07+00:00 service=openai-tts chars=37
+    casey: 170 chars
+  [api] 2026-12-11T03:51:10+00:00 service=openai-tts chars=170
+    riley: 62 chars
+  [api] 2026-12-11T03:51:13+00:00 service=openai-tts chars=62
+  ⚠️  TTS duration check: expected ~5s for 13 words, got 3s (76%) — possible word omission
+    casey: 174 chars
+  [api] 2026-12-11T03:51:14+00:00 service=openai-tts chars=174
+    riley: 144 chars
+  [api] 2026-12-11T03:51:16+00:00 service=openai-tts chars=144
+    casey: 25 chars
+  [api] 2026-12-11T03:51:17+00:00 service=openai-tts chars=25
+    riley: 232 chars
+  [api] 2026-12-11T03:51:20+00:00 service=openai-tts chars=232
+    casey: 97 chars
+  [api] 2026-12-11T03:51:21+00:00 service=openai-tts chars=97
+  ⚠️  TTS duration check: expected ~8s for 21 words, got 5s (71%) — possible word omission
+    riley: 16 chars
+  [api] 2026-12-11T03:51:24+00:00 service=openai-tts chars=16
+  [api] 2026-12-11T03:51:26+00:00 service=openai-tts chars=139
   ✅ Added spoken credits
-📑 Saved chapters: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_chapters_2026-12-10.json
-✅ Generated podcast audio! 7.9 min, 7.2 MB
-🎉 Episode audio complete: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_audio_2026-12-10.mp3
-📄 Saved HTML transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-10.html
-📄 Saved VTT transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-10.vtt
+📑 Saved chapters: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_chapters_2026-12-11.json
+✅ Generated podcast audio! 10.7 min, 9.8 MB
+🎉 Episode audio complete: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_audio_2026-12-11.mp3
+📄 Saved HTML transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-11.html
+📄 Saved VTT transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-11.vtt
 📡 Generating RSS feed for 'proper-pack-daily'...
-✅ Generated RSS feed with 6 episodes: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/feed.xml
+✅ Generated RSS feed with 7 episodes: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/feed.xml
 ✅ Generated site index: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/index.html
   [api totals]
-    claude-polish calls=1 input_tokens=7014
-    claude-script calls=1 input_tokens=7317
-    openai-tts calls=55 chars=6484
+    claude-polish calls=1 input_tokens=7511
+    claude-script calls=1 input_tokens=6753
+    openai-tts calls=64 chars=9090
