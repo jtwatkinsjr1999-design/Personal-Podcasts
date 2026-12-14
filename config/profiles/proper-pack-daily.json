@@ -118,5 +118,6 @@
     "assessed_by": "self"
   },
   "cover_image": "cover.jpg",
-  "spoken_credits": false
+  "spoken_credits": false,
+  "skip_weekends": true
 }

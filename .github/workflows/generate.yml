@@ -30,6 +30,10 @@ concurrency:
 permissions:
   contents: write
 
+# Episode dates and weekday checks use the listener's clock, not UTC.
+env:
+  TZ: America/Chicago
+
 jobs:
   profiles:
     runs-on: ubuntu-latest
@@ -72,11 +76,14 @@ jobs:
               p = json.load(f)
           schedule = p.get("schedule", "weekly")
           day = p.get("schedule_day", "sunday").lower()
-          today = datetime.now(timezone.utc).strftime("%A").lower()
+          today = datetime.now().strftime("%A").lower()  # local: TZ=America/Chicago
           force = "${{ inputs.force }}" == "true"
           manual = "${{ github.event_name }}" == "workflow_dispatch"
           enabled = p.get("enabled", True) is not False
-          due = enabled and (schedule == "daily" or today == day or force or manual)
+          weekend = today in ("saturday", "sunday")
+          # Late-firing GitHub schedules can land on a weekend; weekday shows skip them.
+          off_day = p.get("skip_weekends") and weekend and not manual
+          due = enabled and not off_day and (schedule == "daily" or today == day or force or manual)
           print(f"due={'true' if due else 'false'}")
           print(f"note={schedule}/{day} vs today={today}", flush=True)
           EOF
