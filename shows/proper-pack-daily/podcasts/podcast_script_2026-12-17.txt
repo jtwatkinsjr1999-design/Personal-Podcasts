@@ -1,0 +1,105 @@
+# Proper Pack Daily — 2026-12-17
+
+**RILEY:** Good morning, I'm Riley.
+
+**CASEY:** And I'm Casey. This is Proper Pack Daily, your Thursday morning rundown.
+
+**RILEY:** Today we've got fiber costs squeezing a packaging giant, two very different approaches to packaging recycling law on two continents, a new governor-elect staffing up in Madison, a huge wave of global dealmaking, and an oil market getting jumpy over the Middle East.
+
+**CASEY:** Let's get into it.
+
+**NEWS ROUNDUP**
+
+**RILEY:** Let's start with Packaging and Craft Beverage.
+
+**CASEY:** Four stories here, all circling around recycled fiber and who pays for packaging waste. First up: Smurfit Westrock. Packaging Dive reports the company is leaning harder on its own recycling facilities — including one in Marietta, Georgia — to feed its mills with recovered fiber.
+
+**RILEY:** Why not just buy old corrugated cardboard on the open market like everybody else?
+
+**CASEY:** Because OCC prices have been high, and owning the recycling plants gives Smurfit Westrock a steadier, more predictable supply even when market prices swing. The Packaging Dive piece doesn't get into specific technology investments at these facilities, but the broader point stands — this is about controlling the supply chain rather than riding the open market.
+
+**RILEY:** So vertical integration as a hedge against volatile input costs. That's a pretty direct read for anyone buying paperboard right now — if the biggest player in fiber is leaning on its own MRFs, that tells you something about where prices are headed.
+
+**CASEY:** Right, and for a fiber-based carrier maker, OCC and virgin paperboard pricing is basically your cost of goods. When Smurfit Westrock says it values its MRFs "even when OCC prices are lower," that's a signal this is a long-term strategy, not a one-quarter reaction.
+
+**RILEY:** Meanwhile, across the Atlantic, regulators are moving the opposite direction — toward less burden, not more control. PULPAPERnews.com reports the European Union is easing its producer responsibility rules for packaging waste.
+
+**CASEY:** Easing them how?
+
+**RILEY:** The reporting is thin on specifics, but the thrust is that the EU is loosening some of the compliance requirements that fall on companies putting packaging on the market. That's worth watching because the EU's packaging rules have been one of the stricter templates other regions look at when writing their own EPR laws.
+
+**CASEY:** So if Brussels backs off a bit, that could take some pressure off the global push for stricter packaging mandates generally.
+
+**RILEY:** Could — though one story doesn't undo a trend. Speaking of that trend, the Foodservice Packaging Institute's 2026 Trends Report, covered by Packaging Strategies, says extended producer responsibility is becoming a major driver of decisions in foodservice packaging. We flagged FPI's work on this report yesterday, and today's piece confirms EPR is now something packaging buyers are planning around, not just reacting to.
+
+**CASEY:** That's the U.S. side of the ledger. And it lines up with our last story: Recycling Today reports new research claims California's SB 54 — the state's big extended producer responsibility law — could have what the researchers call "massive" environmental benefits.
+
+**RILEY:** SB 54 is the law that eventually requires a lot of packaging sold in California to be recyclable or compostable.
+
+**CASEY:** That's right, and it's been the bellwether law other states look at. If research keeps backing it up, expect more states to follow California's lead rather than Europe's looser one. For anyone making curbside-recyclable packaging, that's arguably the more important signal than what's happening in Brussels — the U.S. regulatory direction still looks like it's heading toward more fiber-friendly mandates, not fewer.
+
+**RILEY:** So: Europe loosens, California's law gets a favorable research nod, and fiber costs stay tight enough that even Smurfit Westrock is building its own supply chain. Busy morning for paper.
+
+**CASEY:** Let's head to Milwaukee and Wisconsin.
+
+**RILEY:** Two stories out of Madison today, both about Governor-elect David Crowley's transition. First, the Wisconsin Examiner reports Crowley named his first four cabinet appointees Monday, including Jenni Dye as Department of Administration secretary.
+
+**CASEY:** Dye isn't new to Wisconsin government — the Wisconsin Examiner notes she's currently serving within Governor Tony Evers' administration, though the reporting we have doesn't spell out the exact title she's leaving behind.
+
+**RILEY:** Right, and Crowley said in a statement he's building a cabinet that "reflects the values and diverse perspectives of Wisconsin." It's early days — just four names so far — but DOA secretary is generally considered one of the more consequential picks, since that office typically handles the state budget process and state procurement.
+
+**CASEY:** And the second story ties right into that. Civic Media reports Crowley plans to sign an executive order on taxes that would increase take-home pay for workers.
+
+**RILEY:** What's actually in it?
+
+**CASEY:** The reporting is light on mechanics — Civic Media's piece is short — but the headline move is about workers keeping more of their paycheck. Given that Dye is about to run the agency that handles the state budget, these two stories are connected: the incoming administration is staffing up the finance shop right as it rolls out its first tax move.
+
+**RILEY:** Worth watching how specific that executive order gets once Crowley's actually sworn in. Takeaway: new administration, early priorities — taxes and budget leadership are first out of the gate.
+
+**CASEY:** Over to National: Markets and Business.
+
+**RILEY:** Four stories, starting with a big number. The Wall Street Journal reports global M&A value surged to five-point-six trillion dollars in 2026 — the second-highest total on record.
+
+**CASEY:** That's a huge figure. What's driving it?
+
+**RILEY:** AI and tech megadeals, according to the Journal. Interestingly, the number of actual transactions declined — it's a smaller number of much bigger deals. So dealmaking in 2026 was less about volume and more about a handful of enormous bets on AI infrastructure and technology.
+
+**CASEY:** That tracks with what we've been seeing all year — money concentrating around a narrow set of AI winners rather than spreading across the economy.
+
+**RILEY:** Which connects to our next story. The Journal also reports Asian stocks were mixed overnight as investors weigh those tech deals against the Fed outlook — markets trying to balance excitement about AI dealmaking with the prospect of more interest-rate hikes.
+
+**CASEY:** We flagged that Fed-versus-tech tension yesterday too, so this is the same tug-of-war playing out another day.
+
+**RILEY:** Next, a very different kind of M&A story. The Journal reports Imperial Brands has rejected the latest takeover approach from an Altria and Japan Tobacco consortium — this one valued around thirty-six billion dollars.
+
+**CASEY:** Rejected it outright?
+
+**RILEY:** The Journal's framing is that Imperial Brands says this latest offer still significantly undervalues the company. Tobacco consolidation has been a slow-moving story for years, and this suggests Imperial thinks it's worth holding out for more.
+
+**CASEY:** Last one for this segment is oil. The Journal reports crude climbed three percent Thursday, with U.S. benchmark West Texas Intermediate back above eighty dollars a barrel.
+
+**RILEY:** What's pushing it up?
+
+**CASEY:** Escalating attacks on merchant shipping in the Middle East, which are threatening energy flows out of the Gulf — even though, so far, oil has kept moving. The Journal's language is that Gulf flows have been "resilient" despite the attacks, but traders are clearly pricing in the risk that resilience doesn't last.
+
+**RILEY:** Takeaway for markets: AI dealmaking is huge and concentrated, tobacco giants are still haggling over price, and oil's watching the Gulf nervously. Let's go global.
+
+**CASEY:** Two stories. First, NPR's rundown of the Trump-hosted G20 summit, which just wrapped. President Trump hosted the gathering and was expected to hold a press conference and meet one-on-one with Chinese leader Xi Jinping.
+
+**RILEY:** Any concrete outcomes?
+
+**CASEY:** NPR's piece is mostly framed around what to expect from those meetings rather than final results, so the real substance of what Trump and Xi discussed is still filtering out. Worth watching for follow-up reporting on specifics.
+
+**RILEY:** Fair enough — we'll track that as it firms up. The second story is more urgent. The Journal reports Iran has widened its strikes to hit vessels carrying everything from gas to goats — literally livestock shipments, not just oil tankers.
+
+**CASEY:** That's a notable escalation if they're targeting that broad a range of cargo.
+
+**RILEY:** It is. The Journal says the strikes have left a trail of damage and injuries, but — tying back to our oil story — haven't stopped the U.S.-backed flow of oil out of the region. That's exactly the tension driving crude prices higher this morning: attacks are real and widening, but the oil keeps moving, for now.
+
+**CASEY:** So: a G20 summit heavy on anticipation, and a shipping conflict that's getting broader, not calmer.
+
+**RILEY:** That's the rundown for today — fiber costs and recycling law on two continents, a new Wisconsin administration taking shape, record-setting dealmaking, and a Gulf shipping conflict keeping oil traders on edge.
+
+**CASEY:** A lot moving, but nothing here that should throw off your morning plans. Have a good Thursday, everyone.
+
+**RILEY:** See you tomorrow.
