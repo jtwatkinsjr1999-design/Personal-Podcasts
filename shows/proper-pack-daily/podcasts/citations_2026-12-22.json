@@ -1,0 +1,91 @@
+{
+  "episode": {
+    "date": "2026-12-22",
+    "title": "Proper Pack Daily",
+    "description": "<p>A weekday morning briefing: packaging and craft beverage, then Milwaukee, national and global news</p><p><b>Sources cited in this episode:</b></p><ol><li>Packaging Dive - Latest News: <a href=\"https://www.packagingdive.com/news/119th-congress-recycling-packaging-bills/886193/\">How packaging bills fared in the 119th Congress</a></li><li>Brewbound: <a href=\"https://www.brewbound.com/news/life-after-the-ban-where-thc-drinkers-will-turn-next\">Life After the Ban: Will THC Drinkers Turn to RTDs?</a></li><li>Packaging Dive - Latest News: <a href=\"https://www.packagingdive.com/news/containerboard-producers-reset-2026-demand-capacity-recovery/886559/\">Containerboard producers hit the reset button in 2026</a></li><li>Brewbound: <a href=\"https://www.brewbound.com/news/beer-category-needs-hell-of-a-close-to-match-2025-numbers-per-circana-weekly-scans\">Beer Category Needs ‘Hell of a Close’ to Match 2025 Numbers, per Circana Weekly Scans</a></li><li>BizTimes – Milwaukee Business News: <a href=\"https://biztimes.com/two-milwaukee-business-leaders-named-to-gov-elect-crowleys-cabinet/\">Two Milwaukee business leaders named to Gov.-elect Crowley’s cabinet</a></li><li>Urban Milwaukee: <a href=\"https://urbanmilwaukee.com/2026/12/21/mke-county-crowley-will-resign-as-county-executive-dec-28-after-hell-of-a-year/\">MKE County: Crowley Will Resign as County Executive Dec. 28 after ‘Hell of a Year’</a></li><li>WSJ.com: Markets: <a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main\">Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower</a></li><li>WSJ.com: Markets: <a href=\"https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main\">U.S. Stocks Extend Winning Streak, but AI Jitters Persist</a></li><li>WSJ.com: Markets: <a href=\"https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main\">Dollar on Track for Best Year Since 2015</a></li><li>WSJ.com: US Business: <a href=\"https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f\">Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows</a></li><li>WSJ.com: World News: <a href=\"https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews\">Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit</a></li><li>WSJ.com: World News: <a href=\"https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews\">You Asked About Xi Jinping’s China. Here Are Some Answers.</a></li></ol><p><b>TRACE transparency:</b> AI-generated episode (Claude, OpenAI TTS). Self-assessed score 12/20 (Adequate), track B. See https://jtwatkinsjr1999-design.github.io/Personal-Podcasts/</p><p><b>Corrections:</b> jeff@theproperpack.com</p>",
+    "corrections_contact": "jeff@theproperpack.com"
+  },
+  "segments": {
+    "news": {
+      "articles": [
+        {
+          "title": "How packaging bills fared in the 119th Congress",
+          "url": "https://www.packagingdive.com/news/119th-congress-recycling-packaging-bills/886193/",
+          "source": "Packaging Dive - Latest News",
+          "published": "Tue, 22 Dec 2026 11:00:00 -0500"
+        },
+        {
+          "title": "Life After the Ban: Will THC Drinkers Turn to RTDs?",
+          "url": "https://www.brewbound.com/news/life-after-the-ban-where-thc-drinkers-will-turn-next",
+          "source": "Brewbound",
+          "published": "Tue, 22 Dec 2026 16:01:24 +0000"
+        },
+        {
+          "title": "Containerboard producers hit the reset button in 2026",
+          "url": "https://www.packagingdive.com/news/containerboard-producers-reset-2026-demand-capacity-recovery/886559/",
+          "source": "Packaging Dive - Latest News",
+          "published": "Tue, 22 Dec 2026 11:39:00 -0500"
+        },
+        {
+          "title": "Beer Category Needs ‘Hell of a Close’ to Match 2025 Numbers, per Circana Weekly Scans",
+          "url": "https://www.brewbound.com/news/beer-category-needs-hell-of-a-close-to-match-2025-numbers-per-circana-weekly-scans",
+          "source": "Brewbound",
+          "published": "Tue, 22 Dec 2026 15:02:39 +0000"
+        },
+        {
+          "title": "Two Milwaukee business leaders named to Gov.-elect Crowley’s cabinet",
+          "url": "https://biztimes.com/two-milwaukee-business-leaders-named-to-gov-elect-crowleys-cabinet/",
+          "source": "BizTimes – Milwaukee Business News",
+          "published": "Tue, 22 Dec 2026 17:29:07 +0000"
+        },
+        {
+          "title": "MKE County: Crowley Will Resign as County Executive Dec. 28 after ‘Hell of a Year’",
+          "url": "https://urbanmilwaukee.com/2026/12/21/mke-county-crowley-will-resign-as-county-executive-dec-28-after-hell-of-a-year/",
+          "source": "Urban Milwaukee",
+          "published": "Mon, 21 Dec 2026 23:53:19 +0000"
+        },
+        {
+          "title": "Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+          "source": "WSJ.com: Markets",
+          "published": "Tue, 22 Dec 2026 09:56:07 GMT"
+        },
+        {
+          "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
+          "source": "WSJ.com: Markets",
+          "published": "Mon, 21 Dec 2026 19:40:00 GMT"
+        },
+        {
+          "title": "Dollar on Track for Best Year Since 2015",
+          "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main",
+          "source": "WSJ.com: Markets",
+          "published": "Tue, 22 Dec 2026 16:30:00 GMT"
+        },
+        {
+          "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f",
+          "source": "WSJ.com: US Business",
+          "published": "Tue, 22 Dec 2026 16:35:00 GMT"
+        },
+        {
+          "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+          "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+          "source": "WSJ.com: World News",
+          "published": "Tue, 22 Dec 2026 14:11:00 GMT"
+        },
+        {
+          "title": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
+          "url": "https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews",
+          "source": "WSJ.com: World News",
+          "published": "Tue, 22 Dec 2026 11:55:00 GMT"
+        }
+      ]
+    }
+  },
+  "trace": {
+    "total_score": 12,
+    "total_max": 20,
+    "verdict": "Adequate"
+  }
+}
