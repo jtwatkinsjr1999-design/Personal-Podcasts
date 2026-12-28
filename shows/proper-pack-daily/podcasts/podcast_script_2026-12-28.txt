@@ -1,0 +1,123 @@
+# Proper Pack Daily — 2026-12-28
+
+**RILEY:** Good morning, and welcome to Proper Pack Daily. I'm Riley.
+
+**CASEY:** And I'm Casey. Riley covers the markets and the big picture, I handle packaging, craft beverage, and everything Wisconsin.
+
+**RILEY:** Today we've got an Oregon recycling law headed to court, a craft beer shakeout story out of Columbus, a surprise resignation in Milwaukee County government, and a U.S. military strike on Cuba that's already moving chip stocks.
+
+**CASEY:** Busy one. Let's get into it.
+
+**NEWS ROUNDUP**
+
+**RILEY:** Let's start with Packaging and Craft Beverage. Four stories this morning.
+
+**CASEY:** First up: Packaging World is running a year-end list of its top stories from 2026, and coming in at number seven is Oregon's packaging extended producer responsibility law, which is now facing its first constitutional trial challenge.
+
+**RILEY:** What's the actual legal argument? That's the part I'd want to know.
+
+**CASEY:** Packaging World's write-up is pretty thin on the specifics of the challenge itself, so I won't guess at the legal theory. But the headline alone tells you something — Oregon is generally regarded as one of the first states to actually implement an EPR law, not just pass one, and now it's being tested in court. That matters because other states are watching Oregon as the model.
+
+**RILEY:** So if a judge finds a problem with how Oregon built its program, that could ripple into every other state drafting similar rules.
+
+**CASEY:** Exactly. And for a packaging supplier, EPR fee structures often end up treating plastic and fiber differently, according to industry observers — so how this shakes out could affect the cost math for carton and carrier makers either way.
+
+**RILEY:** Noted. What's next?
+
+**CASEY:** Over in Europe, Legal 500 has a piece on the EU's Circular Economy Act, asking whether it's a turning point for circularity and business competitiveness. Again, the summary is light on hard detail, but the framing from Legal 500 is that this is a major regulatory push that companies doing business in Europe need to get ahead of.
+
+**RILEY:** Light on detail, but the direction is clear — Brussels keeps raising the bar on circularity.
+
+**CASEY:** Right, and that's relevant to anyone making recyclable packaging, because stricter EU rules tend to become a de facto global baseline eventually — some point to the way REACH played out for chemicals as a precedent for that pattern.
+
+**RILEY:** Fair point. Third story?
+
+**CASEY:** Columbus Business First has a good one — "Craft beer at a crossroads," looking at why a brewery called Nocterra closed while others in the same market expanded.
+
+**RILEY:** What's the dividing line between the ones that closed and the ones that grew?
+
+**CASEY:** The Business Journals piece frames it as a sorting-out moment for the industry — some breweries are finding room to grow even as others fold, rather than a blanket crash. For a can-carrier supplier, that's the real signal here: the customer base isn't shrinking uniformly, it's bifurcating. The breweries that are expanding are still buying packaging; the ones closing obviously aren't.
+
+**RILEY:** So it's less "craft beer in trouble" and more "craft beer sorting out who survives."
+
+**CASEY:** That's the honest read. Last story in this segment — American Craft Beer is reporting that a federal hemp ban is dealing, in their words, another blow to craft beer.
+
+**RILEY:** Hemp and beer — connect those dots for me.
+
+**CASEY:** The THC beverage category — hemp-derived drinks — has been described by some industry watchers as one of the few growth areas for small beverage makers the last couple years, including breweries diversifying their lineup. The source article is thin on the specific provisions of the ban, so I'll hedge there. But the headline signal is that federal action is squeezing a category that's been propping up some craft producers.
+
+**RILEY:** Worth watching whether that pushes breweries back toward core beer, or just hurts them further.
+
+**CASEY:** That's the segment — Oregon's EPR law in court, the EU tightening circularity rules, craft beer sorting into winners and closures, and hemp beverages taking a federal hit.
+
+**RILEY:** Over to Milwaukee and Wisconsin.
+
+**CASEY:** Two stories today, and the first one is a big local political shake-up. Milwaukee County Executive David Crowley resigned effective Monday, according to FOX6 News Milwaukee.
+
+**RILEY:** That's a significant departure. Did FOX6 say why, or what happens next?
+
+**CASEY:** FOX6's report confirms the resignation itself; it doesn't lay out a reason in the summary available to me, so I won't speculate. What matters for listeners is that Milwaukee County now needs a succession plan, and that's going to be the story to watch in the coming days — who steps in and how.
+
+**RILEY:** Leadership vacuum at the county level always has knock-on effects for budget decisions and development approvals.
+
+**CASEY:** Exactly, and that ties into our second story. BizTimes Milwaukee is reporting the Leonardo DRS Naval Power Systems campus in Menomonee Falls just sold for nearly 100 million dollars — 99.8 million, according to state records.
+
+**RILEY:** That's a serious property. What's on that campus?
+
+**CASEY:** BizTimes says it houses design, testing, and manufacturing for naval and marine power distribution systems for Leonardo DRS, which is based in Arlington, Virginia. A sale that size for an industrial campus suggests continued demand for defense-manufacturing real estate in the Milwaukee suburbs, though it's just one data point.
+
+**RILEY:** So even with county leadership in flux, the industrial real estate market around Milwaukee is still moving big dollars.
+
+**CASEY:** That's the one-line summary — a county exec resignation creates a leadership question, while a nearly hundred-million-dollar defense campus sale shows the manufacturing base nearby is still attracting serious investment.
+
+**RILEY:** Let's go national — markets and business. Four stories, and they're all connected, so bear with me.
+
+**CASEY:** Connected how?
+
+**RILEY:** Start in China. The Wall Street Journal reports Chinese industrial profit growth slowed in November, even though the global AI boom is still boosting earnings in the electronics sector specifically.
+
+**CASEY:** So AI chips are a bright spot, but the broader factory floor is cooling.
+
+**RILEY:** Right, that's the split. And it ties directly into the next story — the Journal's live markets coverage this morning carries the headline "Cuba Strike, Chip Bill Send Nasdaq Lower." Two separate shocks hit tech stocks at once. President Trump declined to veto legislation that weighs on semiconductor stocks, and that combined with news of a U.S. military strike on Cuba to pull the Nasdaq down.
+
+**CASEY:** What's in the chip legislation that spooked investors?
+
+**RILEY:** The Journal's coverage frames it as new export-restriction related legislation Trump let become law rather than blocking, which investors read as tightening the screws on chipmakers' China business. And that connects to story three — the Journal also reports Asian equities fell Monday morning on renewed concern over U.S. restrictions on chip exports to China.
+
+**CASEY:** So this isn't just a one-day U.S. story, it's rattling markets in Asia too.
+
+**RILEY:** Exactly, same worry, two continents. And it all threads back to the fourth story, which is really the big-picture one: the Journal has a piece citing specialists at the Global Trade Alert who say that since President Trump returned to office, the U.S. has steadily ramped up measures that impede global trade.
+
+**CASEY:** What does their research say happens after a government does that — does it ever get walked back?
+
+**RILEY:** That's the useful historical point the Journal makes — trade barriers, once put in place, tend to be hard to unwind. Industries build around them, other countries retaliate in kind, and reversing course becomes politically costly. So the chip restrictions rattling markets today could easily become a permanent feature of the landscape rather than a temporary squeeze.
+
+**CASEY:** So to sum up markets: China's factories are cooling except where AI touches them, chip stocks got hit by both a Cuba strike and new export legislation, that fear spread to Asian markets, and historically, these trade barriers are sticky once they're in place.
+
+**RILEY:** That's the through-line. Now, over to global news — and that Cuba strike deserves its own full look.
+
+**CASEY:** Two stories here. First, the Journal has a piece laying out what's known about the U.S. strike on Cuba. It says this marked the first direct military confrontation between the U.S. and Cuba's military on the island itself.
+
+**RILEY:** That's a historic line to cross. What triggered it?
+
+**CASEY:** The Journal's report is focused on establishing what's confirmed so far rather than the lead-up, so I'll stick to what's reported: this is the first time U.S. and Cuban forces have directly clashed militarily on Cuban soil. Given how rare that is, expect a lot more reporting in the coming days on what led to it and what happens next.
+
+**RILEY:** Understood — we'll follow that as more comes in. What's the second global story?
+
+**CASEY:** Iran has rejected a U.S. move for direct negotiations over the war, according to the Journal. A new letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break what the Journal describes as a monthslong deadlock.
+
+**RILEY:** So Washington reached out at a pretty high level — VP and Treasury Secretary both signing a letter — and Tehran still said no.
+
+**CASEY:** That's what's reported. It signals the diplomatic track isn't moving, even with senior U.S. officials directly involved in the outreach.
+
+**RILEY:** Two stories, same theme — U.S. military and diplomatic engagement abroad both hitting resistance, one with an actual strike, one with a rejected olive branch.
+
+**CASEY:** That's global news for today.
+
+**RILEY:** That's a lot to take in this morning — an Oregon law in court, a craft beer shakeout, Milwaukee County's leadership question, a defense campus sale, chip stocks caught between Cuba and new export rules, and that strike itself.
+
+**CASEY:** Busy news day, but a clear one. We'll keep tracking the Milwaukee County succession and that Cuba story as they develop.
+
+**RILEY:** Thanks for starting your morning with us. I'm Riley.
+
+**CASEY:** And I'm Casey. See you tomorrow on Proper Pack Daily.
