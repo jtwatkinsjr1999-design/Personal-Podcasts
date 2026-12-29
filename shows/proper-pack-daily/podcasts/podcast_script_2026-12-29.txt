@@ -1,0 +1,109 @@
+# Proper Pack Daily — 2026-12-29
+
+**RILEY:** Good morning, and welcome to Proper Pack Daily. I'm Riley.
+
+**CASEY:** And I'm Casey. We've got California's packaging law moving forward, a legal leadership shakeup in Milwaukee County, markets jittery over chip exports and the AI trade, and fresh escalation in the Middle East and Cuba.
+
+**RILEY:** Let's get into it.
+
+**NEWS ROUNDUP**
+
+**RILEY:** First up, Packaging and Craft Beverage — four stories today.
+
+**CASEY:** Big one: California's recycling agency, CalRecycle, gave conditional approval to the state's extended producer responsibility plan under SB 54, according to Packaging Dive. That's four and a half years after the law passed.
+
+**RILEY:** Conditional meaning what, exactly?
+
+**CASEY:** Meaning the group running it, Circular Action Alliance, can start implementing the program for 2027, but regulators are telling them there's still work to do to get it fully compliant. So this is a green light with homework attached.
+
+**RILEY:** And why should someone shipping fiber can carriers care about California specifically?
+
+**CASEY:** Because SB 54 is the template a lot of other states are watching. It shifts recycling costs onto whoever puts packaging on the market. Advocates for fiber-based packaging argue their materials tend to score better under these kinds of programs than plastic ones, so getting the California rules locked in could matter for how carrier makers compete going forward.
+
+**RILEY:** Meanwhile, not everyone's thrilled. The Packer reports that produce growers are saying SB 54 is still unworkable, despite a coalition letter that was supposed to ease concerns.
+
+**CASEY:** That's a different corner of the packaging world — agricultural shipping, not six-packs — but it's the same fight. Compliance costs and reporting burdens landing on smaller operators who feel like the rules were built with big consumer brands in mind.
+
+**RILEY:** Common thread: good policy goal, messy rollout.
+
+**CASEY:** Next, American Craft Beer is out with its look at how many craft breweries closed in 2026. The piece doesn't give one clean national number, but the throughline is familiar — consolidation and closures kept outpacing new openings this year.
+
+**RILEY:** That's consistent with what we've heard the past several years.
+
+**CASEY:** Right, and that matters directly for anyone selling can carriers, because fewer breweries means a shrinking customer base no matter how good your product is. The flip side — the breweries still standing are often the ones investing in packaging that helps them stand out on shelf.
+
+**RILEY:** Last story — Poland. Aabkari Times reports Polish alcoholic beer sales fell fifteen point six percent in November, while non-alcoholic beer gained market share.
+
+**CASEY:** That's a steep drop in one month.
+
+**RILEY:** It is, and it's part of a pattern we keep seeing globally — drinkers shifting toward no- and low-alcohol options. For packaging, that's mostly neutral; a can's a can whether what's inside has alcohol in it or not. But it's a reminder that the growth lane in beverages right now is non-alc, not traditional beer.
+
+**CASEY:** So to sum up packaging and craft beverage: California's EPR law is moving forward but still contested, craft brewery closures continue to squeeze the customer base, and non-alcoholic beer keeps gaining ground.
+
+**RILEY:** Over to Milwaukee and Wisconsin — two stories, and they're really one story in two parts.
+
+**CASEY:** Milwaukee County Executive David Crowley has resigned, according to FOX6 News Milwaukee, as he prepares to move into the governor's office.
+
+**RILEY:** That's a significant shift for county leadership.
+
+**CASEY:** Right, and FOX6 also reports a special election has now been ordered to fill his old county executive seat.
+
+**RILEY:** So Milwaukee County is without a sitting executive until voters fill that seat.
+
+**CASEY:** That's right. No timeline details beyond the election being ordered, per FOX6, but it does mean county business — budget decisions, department oversight — runs through an interim period without the same elected leadership continuity.
+
+**RILEY:** Worth watching who steps up to run, and how fast that election timeline moves.
+
+**CASEY:** In one line: Crowley's out as county executive and heading to the governor's office, and Milwaukee County now has a special election on the calendar to replace him.
+
+**RILEY:** Let's turn to National Markets and Business — four stories moving together.
+
+**CASEY:** Start with Asia. The Wall Street Journal reports Asian equities fell Monday morning on renewed worries over U.S. restrictions on chip exports to China.
+
+**RILEY:** This isn't coming out of nowhere — that tension's been building for a while.
+
+**CASEY:** Right, it's the same underlying tension — Washington tightening what chip technology can go to China — just hitting markets again as the restrictions look more concrete.
+
+**RILEY:** And that bled into Tuesday's U.S. session. The Journal's markets live coverage says Treasury yields rose and stocks slipped, with high borrowing costs and uncertainty over the AI trade weighing on investors.
+
+**CASEY:** So it's not just one worry, it's two stacking on each other — rates and the AI story.
+
+**RILEY:** Exactly, and there's a third layer. A separate Journal piece says Treasury and European bond yields climbed further after fresh Middle East attacks and U.S. strikes in Cuba — we'll get to both of those in global — revived geopolitical concerns.
+
+**CASEY:** So geopolitics is now a bond market story too.
+
+**RILEY:** It is when investors start demanding more yield for holding government debt during instability. Now, here's the one that's more structural than a single day's move. The Journal reports Wall Street's capital-raising boom is about to intensify — markets have already absorbed trillions in stocks, corporate bonds and Treasurys thanks to the AI buildout, and another wave of new issuance is coming that will test how much the market can absorb.
+
+**CASEY:** Test how, specifically?
+
+**RILEY:** Basically whether buyers keep showing up at current prices when supply of new debt and stock keeps climbing. If appetite doesn't keep pace with issuance, that's when borrowing costs for everyone — companies included — start creeping up.
+
+**CASEY:** So to recap markets: chip-export worries hit Asia, that plus AI-trade doubts pushed U.S. yields up and stocks down, geopolitical shocks added to the bond move, and there's a bigger wave of debt and stock issuance still coming that will test how much the market can handle.
+
+**RILEY:** Finally, Global — two stories, and they're connected by the same word: escalation.
+
+**CASEY:** Start in the Middle East. The Wall Street Journal reports seafarers just had their deadliest month since March, as Iran steps up strikes across multiple waterways, part of a campaign to restrict oil flow through the Strait of Hormuz.
+
+**RILEY:** Deadliest since March — that's a specific, grim marker.
+
+**CASEY:** It is, and the Strait of Hormuz detail matters beyond the human cost — that's one of the world's key oil chokepoints, so any disruption there ripples into energy prices and shipping insurance costs globally.
+
+**RILEY:** And it connects straight to what we just covered in markets — that's part of why Treasury yields are climbing, investors pricing in more instability.
+
+**CASEY:** Right. And the other half of that instability — the Journal has a detailed piece out tracing the timeline of the U.S. strike on a shipyard in Havana, Cuba. They say it took just thirty-two minutes from the order being given to impact, reconstructed using flight-tracking data and satellite imagery.
+
+**RILEY:** Thirty-two minutes is fast by any military standard.
+
+**CASEY:** It is, and the Journal's reporting is really about documenting how the strike unfolded rather than the broader fallout, but a U.S. strike inside Cuba is the kind of event that reshapes a lot of diplomatic calculations fast.
+
+**RILEY:** Two very different parts of the world, same effect on the morning's bigger picture — more uncertainty, more pressure on markets already nervous about rates.
+
+**CASEY:** In short: Iran's strikes are making a dangerous month for seafarers near the Strait of Hormuz, and the U.S. has struck a shipyard in Cuba, both feeding the same jittery mood we saw in markets.
+
+**RILEY:** That's the show for today.
+
+**CASEY:** Plenty happening — California's recycling rules, a Milwaukee leadership change, nervous markets, and real tension overseas.
+
+**RILEY:** Take it one story at a time, like we did. We'll be back tomorrow morning with more.
+
+**CASEY:** Thanks for starting your day with us. See you then.
