@@ -1,0 +1,17 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 40.6,
+      "title": "News Roundup"
+    },
+    {
+      "startTime": 476.3,
+      "title": "Credits"
+    }
+  ]
+}
