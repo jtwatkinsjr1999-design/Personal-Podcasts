@@ -2,218 +2,215 @@
 ============================================================
 ✅ TRACE gate passed: 12/20 (Adequate), track B
 📐 Plan: news, 12 articles, ~2250 words, fetch_bodies=False
-📥 [Packaging & Craft Beverage] 132 candidate articles
+📥 [Packaging & Craft Beverage] 123 candidate articles
 📚 Loaded 72 articles from last 8 days
-  ✅ Filtered: 129 articles
+  ✅ Filtered: 119 articles
   🔄 Evolving stories: 1 updates to previous coverage
-  ⏭️  Skipped: 3 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=5940 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6373 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6523 output_tokens=569
-  [api] relevance scoring: 9 articles, input_tokens=1852 output_tokens=135
-  [api] story clustering: 30 articles, input_tokens=4707 output_tokens=237
-  🔗 Cluster "CalRecycle conditionally approves SB 54 EPR plan": canonical="CalRecycle conditionally approves packaging EPR program plan", suppressed 7 duplicate(s)
-  🔗 Cluster "Oregon craft brewery count declines": canonical="Oregon’s Craft Brewery Count Falls Below 300 for the First T", suppressed 4 duplicate(s)
-  🔗 Cluster "San Antonio Growler Exchange closing": canonical="San Antonio craft-beer mainstay The Growler Exchange to shut", suppressed 1 duplicate(s)
-  🔗 Cluster "Craft brewery closures nationwide 2026": canonical="Nearly 500 U.S. Craft Breweries Are Likely to Have Closed in", suppressed 1 duplicate(s)
-  🔗 Cluster "NJ craft beer on-site kitchens push": canonical="NJ craft beer makers push for on-site kitchens to boost brew", suppressed 1 duplicate(s)
-  🔗 Cluster "Ocmulgee Brewpub closing": canonical="Ocmulgee brewpub closing after 10 years in Downtown Macon - ", suppressed 1 duplicate(s)
-📥 [Milwaukee & Wisconsin] 122 candidate articles
+  ⏭️  Skipped: 4 exact duplicates
+  [api] relevance scoring: 40 articles, input_tokens=6078 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6537 output_tokens=569
+  [api] relevance scoring: 39 articles, input_tokens=6446 output_tokens=555
+  [api] story clustering: 30 articles, input_tokens=4751 output_tokens=215
+  🔗 Cluster "Oregon craft brewery count drops": canonical="Oregon’s Craft Brewery Count Fell Below 300 in 2025 for the ", suppressed 2 duplicate(s)
+  🔗 Cluster "Craft beer closures wave nationally": canonical="Tapping out: Five more craft breweries, including Wicked Bar", suppressed 2 duplicate(s)
+  🔗 Cluster "Macon Ocmulgee brewpub closing": canonical="Macon Brewpub Regulars Who Became Friends Get One Last Week ", suppressed 2 duplicate(s)
+  🔗 Cluster "San Antonio brewery closures": canonical="San Antonio craft-beer mainstay The Growler Exchange to shut", suppressed 1 duplicate(s)
+  🔗 Cluster "CalRecycle SB 54 EPR plan approval": canonical="CalRecycle Conditionally Approves SB 54 Extended Producer Re", suppressed 2 duplicate(s)
+  🔗 Cluster "Azerbaijan aluminum can market report": canonical="Azerbaijan Aluminum Can Stock - Market Analysis, Forecast, S", suppressed 2 duplicate(s)
+📥 [Milwaukee & Wisconsin] 120 candidate articles
 📚 Loaded 72 articles from last 8 days
-  ✅ Filtered: 121 articles
+  ✅ Filtered: 119 articles
   🔄 Evolving stories: 2 updates to previous coverage
   ⏭️  Skipped: 1 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=3813 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=5970 output_tokens=569
-  [api] relevance scoring: 40 articles, input_tokens=6294 output_tokens=569
-  [api] relevance scoring: 1 articles, input_tokens=512 output_tokens=23
-  [api] story clustering: 30 articles, input_tokens=4197 output_tokens=292
-  🔗 Cluster "Crowley resigns as Milwaukee County executive": canonical="Milwaukee County Executive David Crowley resigns, prepares f", suppressed 4 duplicate(s)
-  🔗 Cluster "Nicholson-Bovell sworn in as acting executive": canonical="Acting Milwaukee County executive, Nicholson-Bovell sworn in", suppressed 7 duplicate(s)
-  🔗 Cluster "Crowley's farewell speech": canonical="Crowley Says ‘Bittersweet’ Goodbye to Milwaukee County - Urb", suppressed 1 duplicate(s)
-  🔗 Cluster "Evers calls 15th Assembly special election": canonical="Gov. Evers calls special election for 15th Assembly District", suppressed 1 duplicate(s)
-  🔗 Cluster "Interim county executive search": canonical="Milwaukee County interim executive search continues - Milwau", suppressed 1 duplicate(s)
-  🔗 Cluster "Milwaukee County officials moving to Madison": canonical="Milwaukee County’s top attorney following new governor to Ma", suppressed 1 duplicate(s)
-  🔗 Cluster "Crowley cabinet health chief pick": canonical="Crowley rounds out cabinet with health, insurance and other ", suppressed 1 duplicate(s)
+  [api] relevance scoring: 40 articles, input_tokens=3801 output_tokens=569
+  [api] relevance scoring: 40 articles, input_tokens=6019 output_tokens=569
+  [api] relevance scoring: 39 articles, input_tokens=6048 output_tokens=555
+  [api] story clustering: 30 articles, input_tokens=4223 output_tokens=244
+  🔗 Cluster "Nicholson-Bovell sworn in as acting county exec": canonical="Acting Milwaukee County executive, Nicholson-Bovell sworn in", suppressed 9 duplicate(s)
+  🔗 Cluster "Nicholson-Bovell names acting chief of staff": canonical="Nicholson-Bovell Has Chosen Interim County Executive", suppressed 1 duplicate(s)
+  🔗 Cluster "Crowley's cabinet appointments": canonical="Crowley rounds out cabinet with health, insurance and other ", suppressed 2 duplicate(s)
   🔗 Cluster "Right-to-work repeal priority for Democrats": canonical="Right-to-Work Repeal Is a Top Priority for Wisconsin Democra", suppressed 1 duplicate(s)
+  🔗 Cluster "Wisconsin Supreme Court congressional map stay": canonical="Wisconsin Supreme Court grants stay in one of two lawsuits a", suppressed 2 duplicate(s)
+  🔗 Cluster "Special election for 15th Assembly District": canonical="Gov. Evers calls special election for 15th Assembly District", suppressed 1 duplicate(s)
 📥 [National: Markets & Business] 68 candidate articles
 📚 Loaded 72 articles from last 8 days
-  ✅ Filtered: 67 articles
+  ✅ Filtered: 66 articles
   🔄 Evolving stories: 0 updates to previous coverage
-  ⏭️  Skipped: 1 exact duplicates
-  [api] relevance scoring: 40 articles, input_tokens=3601 output_tokens=569
-  [api] relevance scoring: 27 articles, input_tokens=2563 output_tokens=387
-  [api] story clustering: 30 articles, input_tokens=2880 output_tokens=349
-  [api] story clustering: 30 articles, input_tokens=2880 output_tokens=194
-  🔗 Cluster "Fed minutes signal more rate hikes": canonical="The Fed wrapped up its final policy meeting of the year this", suppressed 2 duplicate(s)
-  🔗 Cluster "SK Hynix buys ASML equipment": canonical="SK Hynix to Buy About $7 Billion of Equipment From ASML", suppressed 1 duplicate(s)
-  🔗 Cluster "Oil falls on U.S. inventory build": canonical="Oil Prices Fall as U.S. Inventory Build Outweighs Risks in t", suppressed 2 duplicate(s)
-  🔗 Cluster "Stocks slide on Treasury yields": canonical="U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading", suppressed 1 duplicate(s)
+  ⏭️  Skipped: 2 exact duplicates
+  [api] relevance scoring: 40 articles, input_tokens=3650 output_tokens=569
+  [api] relevance scoring: 26 articles, input_tokens=2539 output_tokens=373
+  [api] story clustering: 30 articles, input_tokens=2913 output_tokens=216
+  🔗 Cluster "Oil and Treasury yields jump on Iran attack prospects": canonical="Stock Market Today: Oil, Treasury Yields Jump on Prospect of", suppressed 1 duplicate(s)
+  🔗 Cluster "Copper jumps on new US tariff": canonical="Copper Jumps After U.S. Imposes New Tariff", suppressed 1 duplicate(s)
+  🔗 Cluster "Oil rises as Trump weighs Iran strikes": canonical="Oil Bounces Back as Trump Said Considering Iran Strikes", suppressed 2 duplicate(s)
+  🔗 Cluster "Iran war impact on oil analyst": canonical="This Analyst Nailed the Iran War’s Impact on Oil. Here’s Wha", suppressed 1 duplicate(s)
+  🔗 Cluster "Oura removes IPO pricing and size": canonical="Oura Removes Pricing, Size from IPO Filing", suppressed 1 duplicate(s)
+  🔗 Cluster "Asian stocks mixed as oil rallies on Iran": canonical="Asian Stocks Mixed in Final Session of 2026; Oil Rallies on ", suppressed 1 duplicate(s)
 📥 [Global] 37 candidate articles
 📚 Loaded 72 articles from last 8 days
   ✅ Filtered: 35 articles
   🔄 Evolving stories: 0 updates to previous coverage
   ⏭️  Skipped: 2 exact duplicates
-  [api] relevance scoring: 35 articles, input_tokens=3248 output_tokens=499
-  [api] story clustering: 30 articles, input_tokens=2889 output_tokens=202
-  🔗 Cluster "US strike on Cuba": canonical="Trump’s Strike on Cuba Has Made It Harder to Negotiate the D", suppressed 11 duplicate(s)
-  🔗 Cluster "Cuba regime change debate": canonical="Opinion | What Do We Do When Cuba Is Free?", suppressed 1 duplicate(s)
-  🔗 Cluster "Ukraine robot warfare": canonical="How Ukrainian Commanders Adapted to the ‘Uncontrolled Chaos’", suppressed 1 duplicate(s)
+  [api] relevance scoring: 35 articles, input_tokens=3199 output_tokens=499
+  [api] story clustering: 30 articles, input_tokens=2835 output_tokens=206
+  🔗 Cluster "US strikes on Cuba": canonical="U.S. Attack Threatens the Fragile Lifeline From America to C", suppressed 6 duplicate(s)
+  🔗 Cluster "Cuba future and regime change debate": canonical="Trump promises a 'free Cuba' at meeting of Latin American al", suppressed 3 duplicate(s)
+  🔗 Cluster "Oil prices and Middle East tensions": canonical="Oil Settles Lower as Oil Flows Continue to Offset Middle Eas", suppressed 1 duplicate(s)
 🏆 Selected 12 stories:
-   [11] Packaging & Craft Beverage | CalRecycle conditionally approves packaging EPR program plan for 2027 - Pac
-   [8] Packaging & Craft Beverage | Nearly 500 U.S. Craft Breweries Are Likely to Have Closed in 2026 - Vinetur
-   [7] Packaging & Craft Beverage | Oregon’s Craft Brewery Count Falls Below 300 for the First Time Since 2018 
-   [6] Packaging & Craft Beverage | The Good, The Bad, And The Ugly Of Pennsylvania Craft Beer In 2026 - Brewer
-   [11] Milwaukee & Wisconsin | Acting Milwaukee County executive, Nicholson-Bovell sworn in - FOX6 News Mi
-   [10] Milwaukee & Wisconsin | Milwaukee County Executive David Crowley resigns, prepares for governor rol
-   [9] National: Markets & Business | The Fed wrapped up its final policy meeting of the year this month with off
-   [7] National: Markets & Business | How the Democrats Plan to Level Their Sights on Wall Street
-   [7] National: Markets & Business | U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading
-   [7] National: Markets & Business | U.S. Home Price Growth Moderated Slightly in October
-   [9] Global | Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants
-   [7] Global | Kim Rebukes U.S. for Strike on Cuba but Praises Trump
+   [9] Packaging & Craft Beverage | Recycling beer can carriers is a 'community effort' through program founded
+   [9] Packaging & Craft Beverage | CalRecycle Conditionally Approves SB 54 Extended Producer Responsibility Pl
+   [9] Packaging & Craft Beverage | Oregon’s Craft Brewery Count Fell Below 300 in 2025 for the First Time Sinc
+   [8] Packaging & Craft Beverage | How will bottle bills fare in 2027? - Recycling Today
+   [9] Milwaukee & Wisconsin | Acting Milwaukee County executive, Nicholson-Bovell sworn in - NewsBreak: L
+   [8] Milwaukee & Wisconsin | Right-to-Work Repeal Is a Top Priority for Wisconsin Democrats
+   [9] National: Markets & Business | U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade
+   [9] National: Markets & Business | Copper Jumps After U.S. Imposes New Tariff
+   [8] National: Markets & Business | Oil Bounces Back as Trump Said Considering Iran Strikes
+   [8] National: Markets & Business | The U.S. economy grew briskly in 2026, despite obstacles such as halted lab
+   [9] Global | Trump Is Considering New Strikes on Iran
+   [8] Global | U.S. Attack Threatens the Fragile Lifeline From America to Cuba
   Generating news script (~2250 words) with claude-sonnet-5...
-  [api] 2026-12-30T22:54:14+00:00 service=claude-script input_tokens=8415
+  [api] 2026-12-31T18:04:36+00:00 service=claude-script input_tokens=7314
   Polishing + fact-checking script...
-  [api] 2026-12-30T22:54:59+00:00 service=claude-polish input_tokens=8054
-💾 Saved script: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_script_2026-12-30.txt
-📋 Saved citations: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/citations_2026-12-30.json
+  [api] 2026-12-31T18:05:23+00:00 service=claude-polish input_tokens=7730
+💾 Saved script: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_script_2026-12-31.txt
+📋 Saved citations: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/citations_2026-12-31.json
 📊 Generating audio with music interludes...
-🎭 Parsed script into segments: welcome=3, news=54, spotlight=0, deep_dive=0
+🎭 Parsed script into segments: welcome=3, news=56, spotlight=0, deep_dive=0
   🎤 Generating welcome section...
     riley: 58 chars
-  [api] 2026-12-30T22:55:02+00:00 service=openai-tts chars=58
-  ⚠️  TTS duration check: expected ~4s for 11 words, got 3s (70%) — possible word omission
-    casey: 210 chars
-  [api] 2026-12-30T22:55:06+00:00 service=openai-tts chars=210
-  ⚠️  TTS duration check: expected ~16s for 42 words, got 12s (76%) — possible word omission
+  [api] 2026-12-31T18:05:27+00:00 service=openai-tts chars=58
+  ⚠️  TTS duration check: expected ~4s for 11 words, got 2s (68%) — possible word omission
+    casey: 350 chars
+  [api] 2026-12-31T18:05:30+00:00 service=openai-tts chars=350
     riley: 18 chars
-  [api] 2026-12-30T22:55:08+00:00 service=openai-tts chars=18
+  [api] 2026-12-31T18:05:32+00:00 service=openai-tts chars=18
   📰 Generating news section...
-    riley: 60 chars
-  [api] 2026-12-30T22:55:10+00:00 service=openai-tts chars=60
-    casey: 207 chars
-  [api] 2026-12-30T22:55:12+00:00 service=openai-tts chars=207
-    riley: 46 chars
-  [api] 2026-12-30T22:55:13+00:00 service=openai-tts chars=46
-    casey: 260 chars
-  [api] 2026-12-30T22:55:15+00:00 service=openai-tts chars=260
-    riley: 77 chars
-  [api] 2026-12-30T22:55:18+00:00 service=openai-tts chars=77
-    casey: 281 chars
-  [api] 2026-12-30T22:55:20+00:00 service=openai-tts chars=281
-    riley: 25 chars
-  [api] 2026-12-30T22:55:23+00:00 service=openai-tts chars=25
-    casey: 96 chars
-  [api] 2026-12-30T22:55:24+00:00 service=openai-tts chars=96
-    riley: 37 chars
-  [api] 2026-12-30T22:55:26+00:00 service=openai-tts chars=37
-    casey: 115 chars
-  [api] 2026-12-30T22:55:28+00:00 service=openai-tts chars=115
-    riley: 81 chars
-  [api] 2026-12-30T22:55:29+00:00 service=openai-tts chars=81
-    casey: 208 chars
-  [api] 2026-12-30T22:55:31+00:00 service=openai-tts chars=208
+    riley: 67 chars
+  [api] 2026-12-31T18:05:35+00:00 service=openai-tts chars=67
+    casey: 350 chars
+  [api] 2026-12-31T18:05:37+00:00 service=openai-tts chars=350
+    riley: 103 chars
+  [api] 2026-12-31T18:05:41+00:00 service=openai-tts chars=103
+    casey: 366 chars
+  [api] 2026-12-31T18:05:46+00:00 service=openai-tts chars=366
+    riley: 141 chars
+  [api] 2026-12-31T18:05:49+00:00 service=openai-tts chars=141
+    casey: 93 chars
+  [api] 2026-12-31T18:05:51+00:00 service=openai-tts chars=93
+    riley: 268 chars
+  [api] 2026-12-31T18:05:54+00:00 service=openai-tts chars=268
+    casey: 268 chars
+  [api] 2026-12-31T18:05:56+00:00 service=openai-tts chars=268
+    riley: 133 chars
+  [api] 2026-12-31T18:05:58+00:00 service=openai-tts chars=133
+    casey: 213 chars
+  [api] 2026-12-31T18:06:01+00:00 service=openai-tts chars=213
+    riley: 45 chars
+  [api] 2026-12-31T18:06:03+00:00 service=openai-tts chars=45
+    casey: 466 chars
+  [api] 2026-12-31T18:06:06+00:00 service=openai-tts chars=466
+    riley: 83 chars
+  [api] 2026-12-31T18:06:08+00:00 service=openai-tts chars=83
+    casey: 195 chars
+  [api] 2026-12-31T18:06:11+00:00 service=openai-tts chars=195
     riley: 70 chars
-  [api] 2026-12-30T22:55:35+00:00 service=openai-tts chars=70
-  ⚠️  TTS duration check: expected ~5s for 14 words, got 4s (80%) — possible word omission
-    casey: 103 chars
-  [api] 2026-12-30T22:55:36+00:00 service=openai-tts chars=103
-    riley: 17 chars
-  [api] 2026-12-30T22:55:39+00:00 service=openai-tts chars=17
-    casey: 237 chars
-  [api] 2026-12-30T22:55:41+00:00 service=openai-tts chars=237
-    riley: 37 chars
-  [api] 2026-12-30T22:55:44+00:00 service=openai-tts chars=37
-    casey: 225 chars
-  [api] 2026-12-30T22:55:45+00:00 service=openai-tts chars=225
-    riley: 149 chars
-  [api] 2026-12-30T22:55:48+00:00 service=openai-tts chars=149
-    riley: 32 chars
-  [api] 2026-12-30T22:55:49+00:00 service=openai-tts chars=32
-    casey: 157 chars
-  [api] 2026-12-30T22:55:52+00:00 service=openai-tts chars=157
-    riley: 30 chars
-  [api] 2026-12-30T22:55:54+00:00 service=openai-tts chars=30
-    casey: 197 chars
-  [api] 2026-12-30T22:55:57+00:00 service=openai-tts chars=197
-    riley: 32 chars
-  [api] 2026-12-30T22:55:59+00:00 service=openai-tts chars=32
-    casey: 211 chars
-  [api] 2026-12-30T22:56:02+00:00 service=openai-tts chars=211
-    riley: 121 chars
-  [api] 2026-12-30T22:56:03+00:00 service=openai-tts chars=121
-    casey: 177 chars
-  [api] 2026-12-30T22:56:05+00:00 service=openai-tts chars=177
-    riley: 33 chars
-  [api] 2026-12-30T22:56:07+00:00 service=openai-tts chars=33
-    casey: 39 chars
-  [api] 2026-12-30T22:56:08+00:00 service=openai-tts chars=39
-    riley: 244 chars
-  [api] 2026-12-30T22:56:10+00:00 service=openai-tts chars=244
-    casey: 53 chars
-  [api] 2026-12-30T22:56:11+00:00 service=openai-tts chars=53
-  ⚠️  TTS duration check: expected ~4s for 11 words, got 3s (75%) — possible word omission
-    riley: 134 chars
-  [api] 2026-12-30T22:56:14+00:00 service=openai-tts chars=134
-    casey: 81 chars
-  [api] 2026-12-30T22:56:15+00:00 service=openai-tts chars=81
-    riley: 132 chars
-  [api] 2026-12-30T22:56:17+00:00 service=openai-tts chars=132
-    casey: 58 chars
-  [api] 2026-12-30T22:56:18+00:00 service=openai-tts chars=58
-    riley: 193 chars
-  [api] 2026-12-30T22:56:21+00:00 service=openai-tts chars=193
-    casey: 31 chars
-  [api] 2026-12-30T22:56:22+00:00 service=openai-tts chars=31
-    riley: 175 chars
-  [api] 2026-12-30T22:56:23+00:00 service=openai-tts chars=175
-    casey: 53 chars
-  [api] 2026-12-30T22:56:24+00:00 service=openai-tts chars=53
-    riley: 257 chars
-  [api] 2026-12-30T22:56:26+00:00 service=openai-tts chars=257
+  [api] 2026-12-31T18:06:14+00:00 service=openai-tts chars=70
+    casey: 272 chars
+  [api] 2026-12-31T18:06:16+00:00 service=openai-tts chars=272
+    riley: 238 chars
+  [api] 2026-12-31T18:06:20+00:00 service=openai-tts chars=238
     casey: 52 chars
-  [api] 2026-12-30T22:56:28+00:00 service=openai-tts chars=52
-    riley: 177 chars
-  [api] 2026-12-30T22:56:29+00:00 service=openai-tts chars=177
-    riley: 25 chars
-  [api] 2026-12-30T22:56:31+00:00 service=openai-tts chars=25
-    casey: 271 chars
-  [api] 2026-12-30T22:56:33+00:00 service=openai-tts chars=271
-    riley: 39 chars
-  [api] 2026-12-30T22:56:34+00:00 service=openai-tts chars=39
-    casey: 188 chars
-  [api] 2026-12-30T22:56:36+00:00 service=openai-tts chars=188
-    riley: 27 chars
-  [api] 2026-12-30T22:56:37+00:00 service=openai-tts chars=27
-    casey: 187 chars
-  [api] 2026-12-30T22:56:39+00:00 service=openai-tts chars=187
-  ⚠️  TTS duration check: expected ~15s for 38 words, got 11s (76%) — possible word omission
-    riley: 69 chars
-  [api] 2026-12-30T22:56:42+00:00 service=openai-tts chars=69
-    casey: 102 chars
-  [api] 2026-12-30T22:56:45+00:00 service=openai-tts chars=102
-  ⚠️  TTS duration check: expected ~8s for 22 words, got 6s (73%) — possible word omission
-    riley: 177 chars
-  [api] 2026-12-30T22:56:48+00:00 service=openai-tts chars=177
-    casey: 185 chars
-  [api] 2026-12-30T22:56:50+00:00 service=openai-tts chars=185
-    riley: 115 chars
-  [api] 2026-12-30T22:56:53+00:00 service=openai-tts chars=115
-    riley: 71 chars
-  [api] 2026-12-30T22:56:55+00:00 service=openai-tts chars=71
+  [api] 2026-12-31T18:06:21+00:00 service=openai-tts chars=52
+    riley: 125 chars
+  [api] 2026-12-31T18:06:24+00:00 service=openai-tts chars=125
+    casey: 104 chars
+  [api] 2026-12-31T18:06:25+00:00 service=openai-tts chars=104
+    riley: 269 chars
+  [api] 2026-12-31T18:06:27+00:00 service=openai-tts chars=269
+    casey: 119 chars
+  [api] 2026-12-31T18:06:29+00:00 service=openai-tts chars=119
+    riley: 47 chars
+  [api] 2026-12-31T18:06:31+00:00 service=openai-tts chars=47
+    casey: 126 chars
+  [api] 2026-12-31T18:06:34+00:00 service=openai-tts chars=126
+    riley: 173 chars
+  [api] 2026-12-31T18:06:36+00:00 service=openai-tts chars=173
+    casey: 180 chars
+  [api] 2026-12-31T18:06:38+00:00 service=openai-tts chars=180
+    riley: 68 chars
+  [api] 2026-12-31T18:06:40+00:00 service=openai-tts chars=68
+    casey: 200 chars
+  [api] 2026-12-31T18:06:42+00:00 service=openai-tts chars=200
+    riley: 171 chars
+  [api] 2026-12-31T18:06:46+00:00 service=openai-tts chars=171
+    casey: 44 chars
+  [api] 2026-12-31T18:06:48+00:00 service=openai-tts chars=44
+    riley: 136 chars
+  [api] 2026-12-31T18:06:51+00:00 service=openai-tts chars=136
+    casey: 15 chars
+  [api] 2026-12-31T18:06:53+00:00 service=openai-tts chars=15
+    riley: 216 chars
+  [api] 2026-12-31T18:06:56+00:00 service=openai-tts chars=216
+    casey: 64 chars
+  [api] 2026-12-31T18:06:58+00:00 service=openai-tts chars=64
   ⚠️  TTS duration check: expected ~5s for 13 words, got 3s (75%) — possible word omission
-  [api] 2026-12-30T22:56:58+00:00 service=openai-tts chars=139
+    riley: 151 chars
+  [api] 2026-12-31T18:06:59+00:00 service=openai-tts chars=151
+    casey: 35 chars
+  [api] 2026-12-31T18:07:01+00:00 service=openai-tts chars=35
+    riley: 224 chars
+  [api] 2026-12-31T18:07:05+00:00 service=openai-tts chars=224
+    casey: 69 chars
+  [api] 2026-12-31T18:07:06+00:00 service=openai-tts chars=69
+    riley: 211 chars
+  [api] 2026-12-31T18:07:09+00:00 service=openai-tts chars=211
+    casey: 215 chars
+  [api] 2026-12-31T18:07:11+00:00 service=openai-tts chars=215
+    riley: 79 chars
+  [api] 2026-12-31T18:07:13+00:00 service=openai-tts chars=79
+    casey: 219 chars
+  [api] 2026-12-31T18:07:15+00:00 service=openai-tts chars=219
+    riley: 208 chars
+  [api] 2026-12-31T18:07:20+00:00 service=openai-tts chars=208
+    casey: 58 chars
+  [api] 2026-12-31T18:07:23+00:00 service=openai-tts chars=58
+    riley: 213 chars
+  [api] 2026-12-31T18:07:26+00:00 service=openai-tts chars=213
+    casey: 66 chars
+  [api] 2026-12-31T18:07:28+00:00 service=openai-tts chars=66
+    riley: 169 chars
+  [api] 2026-12-31T18:07:31+00:00 service=openai-tts chars=169
+    casey: 168 chars
+  [api] 2026-12-31T18:07:35+00:00 service=openai-tts chars=168
+    riley: 22 chars
+  [api] 2026-12-31T18:07:36+00:00 service=openai-tts chars=22
+    casey: 196 chars
+  [api] 2026-12-31T18:07:37+00:00 service=openai-tts chars=196
+    riley: 169 chars
+  [api] 2026-12-31T18:07:40+00:00 service=openai-tts chars=169
+    casey: 59 chars
+  [api] 2026-12-31T18:07:41+00:00 service=openai-tts chars=59
+    riley: 113 chars
+  [api] 2026-12-31T18:07:43+00:00 service=openai-tts chars=113
+    riley: 219 chars
+  [api] 2026-12-31T18:07:45+00:00 service=openai-tts chars=219
+    casey: 71 chars
+  [api] 2026-12-31T18:07:47+00:00 service=openai-tts chars=71
+  ⚠️  TTS duration check: expected ~5s for 14 words, got 3s (66%) — possible word omission
+    riley: 16 chars
+  [api] 2026-12-31T18:07:49+00:00 service=openai-tts chars=16
+  [api] 2026-12-31T18:07:51+00:00 service=openai-tts chars=139
   ✅ Added spoken credits
-📑 Saved chapters: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_chapters_2026-12-30.json
-✅ Generated podcast audio! 8.4 min, 7.7 MB
-🎉 Episode audio complete: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_audio_2026-12-30.mp3
-📄 Saved HTML transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-30.html
-📄 Saved VTT transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-30.vtt
+📑 Saved chapters: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_chapters_2026-12-31.json
+✅ Generated podcast audio! 10.6 min, 9.7 MB
+🎉 Episode audio complete: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_audio_2026-12-31.mp3
+📄 Saved HTML transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-31.html
+📄 Saved VTT transcript to: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/podcasts/podcast_transcript_2026-12-31.vtt
 📡 Generating RSS feed for 'proper-pack-daily'...
-✅ Generated RSS feed with 21 episodes: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/feed.xml
+✅ Generated RSS feed with 22 episodes: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/feed.xml
 ✅ Generated site index: /home/runner/work/Personal-Podcasts/Personal-Podcasts/shows/proper-pack-daily/index.html
   [api totals]
-    claude-polish calls=1 input_tokens=8054
-    claude-script calls=1 input_tokens=8415
-    openai-tts calls=58 chars=6881
+    claude-polish calls=1 input_tokens=7730
+    claude-script calls=1 input_tokens=7314
+    openai-tts calls=60 chars=8995
