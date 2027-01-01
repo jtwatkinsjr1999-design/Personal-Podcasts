@@ -1,0 +1,119 @@
+# Proper Pack Daily — 2027-01-01
+
+**RILEY:** Good morning, it's New Year's Day — or the first real workday after, depending on your calendar. I'm Riley.
+
+**CASEY:** And I'm Casey. This is Proper Pack Daily, your weekday briefing on packaging, craft beverage, Milwaukee, and the wider world.
+
+**RILEY:** Today we've got California's packaging law moving forward, more craft breweries closing their doors, a Kenosha factory opening for the data-center boom, oil's wild year on Wall Street, and the possibility of new U.S. strikes on Iran.
+
+**CASEY:** Let's get into it.
+
+**NEWS ROUNDUP**
+
+**RILEY:** Packaging and craft beverage, three stories this morning. First up, California.
+
+**CASEY:** California has conditionally approved its producer responsibility plan for packaging waste, according to Howl.Link. This is the state's extended producer responsibility program — EPR — finally getting a green light, even if it's a conditional one.
+
+**RILEY:** Conditional meaning what, exactly?
+
+**CASEY:** The article doesn't spell out every condition, but the gist is the state is signing off on the framework while leaving room to adjust it. And PlasticsToday has a companion piece out today breaking down the 2027 EPR fees producers actually have to pay under programs like this.
+
+**RILEY:** So this is the year it stops being theoretical.
+
+**CASEY:** Right. For years EPR has been something brands talked about preparing for. Now the fee structures are live, and PlasticsToday says producers need to "decode" them — their word. Programs like this are generally designed so fees vary by material type and recyclability, though the piece doesn't lay out California's exact figures.
+
+**RILEY:** And that's the hook for fiber versus plastic packaging.
+
+**CASEY:** Exactly. In EPR programs broadly, harder-to-recycle materials tend to carry higher fees than curbside-recyclable ones. So for a paperboard can carrier competing against a plastic ring carrier, that kind of fee gap could start showing up directly in the cost comparison this year, not in some future rulemaking.
+
+**RILEY:** Worth watching which way California finalizes those conditions. Next story — this one's tougher news.
+
+**CASEY:** Five more craft breweries closed out the year, including Wicked Barley, according to Action News Jax.
+
+**RILEY:** That's on top of what we've already heard all year.
+
+**CASEY:** It is. And it fits a bigger pattern — NewsBreak is reporting that America's craft beer boom is "going flat," their phrase, as a wave of breweries close and younger drinkers move on.
+
+**RILEY:** Is this a 2026 story or a longer-term shift?
+
+**CASEY:** Longer term. The NewsBreak piece frames it as craft beer's growth era ending — younger drinkers moving on to other categories, by their account — combined with the economics getting harder for small breweries to survive on.
+
+**RILEY:** So fewer breweries opening, fewer cans needing carriers in the first place.
+
+**CASEY:** That's the honest read. It's not a great backdrop for any supplier selling into the craft brewery channel — fewer open taprooms and shelf placements means a smaller customer base overall, separate from whatever's happening with packaging material choice.
+
+**RILEY:** One sentence to wrap that up: California's packaging fees are becoming real money this year, even as the brewery count they're meant to apply to keeps shrinking.
+
+**CASEY:** Over to Milwaukee and Wisconsin — two stories.
+
+**RILEY:** First, manufacturing. Rehlko has opened a new plant in Kenosha, according to Wisconsin Public Radio.
+
+**CASEY:** What are they making there?
+
+**RILEY:** Enclosures for industrial generators — the backup power systems that keep data centers running. WPR notes this ties directly into the data center construction boom.
+
+**CASEY:** That's a real Wisconsin growth story — data centers need power backup, and somebody's got to build the housings for those generators.
+
+**RILEY:** It's a good example of an old-line manufacturing state finding a new customer in a very 2026 industry.
+
+**CASEY:** Second story, and this one's been brewing — pun intended — for a while. Wisconsin tribes have signed a deal for statewide mobile sports betting, according to WKOW.
+
+**RILEY:** Statewide meaning it's not limited to tribal land anymore?
+
+**CASEY:** That's the significance — mobile betting on your phone, anywhere in the state, rather than just at the casino. WKOW's report is light on the rollout timeline, but the deal itself is the news: Wisconsin tribes agreeing to bring mobile sports betting statewide.
+
+**RILEY:** Worth watching how fast that actually goes live. One-line recap: Kenosha's adding manufacturing jobs tied to data centers, and Wisconsin's about to get statewide mobile sports betting.
+
+**CASEY:** Now over to national markets and business — Riley, this is your lane today.
+
+**RILEY:** Four stories, and they all kind of talk to each other. Let's start with tariffs. President Trump has raised U.S. tariffs on Canadian automobiles to 35%, according to the Wall Street Journal.
+
+**CASEY:** Is that higher or lower than what was threatened before?
+
+**RILEY:** Lower, actually — the Journal calls it "a step back from previous tariff threats." But even at 35%, it still risks major disruption to the North American auto sector, because U.S. and Canadian auto manufacturing is so tightly integrated — parts cross the border multiple times before a car's finished.
+
+**CASEY:** So even a "smaller" tariff number still ripples through the whole supply chain.
+
+**RILEY:** Right, and the Journal flags consumer price increases as the likely knock-on effect. Next — markets closed out a genuinely wild year. The Journal's year-end wrap: oil's global benchmark price ended up 48% for the year, while the Nasdaq closed more than 11% below its October high.
+
+**CASEY:** Oil up nearly half, tech stocks down double digits from their peak — that's a big gap.
+
+**RILEY:** It is, and the Journal frames the close of the year as "a new bout of uncertainty" rather than a clean resolution. Which connects to the next story — Treasury yields.
+
+**CASEY:** The 10-year?
+
+**RILEY:** The U.S. 10-year Treasury yield ended the year above 5% — first time since 2001, according to the Journal. Yields jumped after news that President Trump was weighing a fresh round of strikes on Iran.
+
+**CASEY:** So geopolitical risk is literally showing up in bond yields now.
+
+**RILEY:** That's the read — oil and yields moving together on Iran risk. And then, grounding all of that in the actual labor market: jobless claims rose last week. The Labor Department says claims hit 188,000 for the week through December 26th, up from 182,000 the week before.
+
+**CASEY:** That's a small move.
+
+**RILEY:** It is, six thousand claims, nothing dramatic. But paired with a 5% 10-year yield and oil up 48% on the year, it's one more data point the Fed will be weighing. One-sentence takeaway: 2026 ends with energy prices up, tech stocks down from their highs, and bond yields at a 25-year high — all colored by Iran risk.
+
+**CASEY:** Which is a perfect handoff to Global — two stories.
+
+**RILEY:** Top of the list: Trump is weighing new attacks on Iran, according to NPR. The network's international correspondents say there's growing uncertainty that diplomatic talks will prevent further escalation.
+
+**CASEY:** Is there any more specificity on what "new attacks" means?
+
+**RILEY:** NPR doesn't detail targets or timing in this piece — it's framed as part of their broader look at what to watch globally in the year ahead. But given what we just covered in markets, the financial world is already pricing in the risk, whether or not it actually happens.
+
+**CASEY:** That's a good reminder that markets react to the threat, not just the event. Last story — Cuba.
+
+**RILEY:** The Wall Street Journal reports that before a recent U.S. strike, Cuba's tourism industry was already in free fall — down nearly 90% from its 2018 peak.
+
+**CASEY:** Ninety percent is enormous. What's the Journal's explanation?
+
+**RILEY:** They describe tourism as a financial lifeline both for ordinary Cubans and for the government itself, and say it had been collapsing well before this latest U.S. action added more pressure.
+
+**CASEY:** So whatever happens next politically, the economic floor was already gone.
+
+**RILEY:** That's the Journal's framing, yes. One-sentence wrap: Iran risk is shaping both Washington's next moves and Wall Street's bond yields, while Cuba's tourism economy was cratering long before the latest headline.
+
+**CASEY:** That's the rundown — craft beer's tough year, Kenosha's new plant, a wild finish to markets, and real tension with Iran heading into 2027.
+
+**RILEY:** Whatever 2027 brings, we'll be back tomorrow to walk through it with you.
+
+**CASEY:** Happy New Year, everybody. See you then.
